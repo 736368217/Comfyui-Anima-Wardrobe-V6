@@ -109,7 +109,7 @@
    "id": "wuthering_waves",
    "en": "wuthering waves",
    "zh": "鸣潮",
-   "count": 63,
+   "count": 64,
    "pop": 39371,
    "target": true
   },
@@ -125,7 +125,7 @@
    "id": "genshin_impact",
    "en": "genshin impact",
    "zh": "原神",
-   "count": 58,
+   "count": 59,
    "pop": 213991,
    "target": false
   },
@@ -1258,6 +1258,14 @@
    "target": false
   },
   {
+   "id": "meitantei_conan",
+   "en": "meitantei conan",
+   "zh": "名侦探柯南",
+   "count": 2,
+   "pop": 2520,
+   "target": false
+  },
+  {
    "id": "nanashi_inc",
    "en": "nanashi inc.",
    "zh": "Nanashi Inc.",
@@ -2279,6 +2287,14 @@
    "zh": "魔兽世界",
    "count": 1,
    "pop": 850,
+   "target": false
+  },
+  {
+   "id": "witch_springs",
+   "en": "witch springs",
+   "zh": "魔女之泉",
+   "count": 1,
+   "pop": 62,
    "target": false
   },
   {
@@ -6275,11 +6291,10 @@
    "trigger": "makima, chainsaw man",
    "pop": 7069,
    "hair": "red",
-   "eyes": "yellow",
+   "eyes": "golden",
    "tags": [
     "1girl",
-    "ringed eyes",
-    "yellow eyes",
+    "golden ringed eyes",
     "red hair",
     "long hair",
     "medium hair",
@@ -22429,13 +22444,12 @@
    "work": "chainsaw man",
    "trigger": "reze, chainsaw man",
    "pop": 2121,
-   "hair": "black",
+   "hair": "purple",
    "eyes": "green",
    "tags": [
     "1girl",
     "hair between eyes",
     "green eyes",
-    "black hair",
     "single hair bun",
     "short hair",
     "medium hair",
@@ -23397,6 +23411,25 @@
    ],
    "src": "wardrobe",
    "thumb": "neptune_neptunia"
+  },
+  {
+   "tag": "haibara_ai",
+   "name": "haibara ai",
+   "zh": "灰原哀",
+   "work": "meitantei conan",
+   "trigger": "haibara ai, meitantei conan",
+   "pop": 2033,
+   "hair": "brown",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "brown hair",
+    "short hair",
+    "blue eyes",
+    "hair between eyes"
+   ],
+   "src": "safebooru",
+   "thumb": "haibara_ai"
   },
   {
    "tag": "takane_lui",
@@ -55087,6 +55120,24 @@
    "thumb": "tribbie_honkai_star_rail"
   },
   {
+   "tag": "miyano_shiho",
+   "name": "miyano shiho",
+   "zh": "宫野志保",
+   "work": "meitantei conan",
+   "trigger": "miyano shiho, meitantei conan",
+   "pop": 487,
+   "hair": "brown",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "brown hair",
+    "short hair",
+    "blue eyes"
+   ],
+   "src": "safebooru",
+   "thumb": "miyano_shiho"
+  },
+  {
    "tag": "yatogami_tohka",
    "name": "yatogami tohka",
    "zh": "夜刀神十香",
@@ -56504,6 +56555,29 @@
    ],
    "src": "safebooru",
    "thumb": "trinnon_honkai_star_rail"
+  },
+  {
+   "tag": "fleurdelys_(wuthering_waves)",
+   "name": "fleurdelys",
+   "zh": "卡提希娅·芙露德莉斯",
+   "work": "wuthering waves",
+   "trigger": "fleurdelys, wuthering waves",
+   "pop": 264,
+   "hair": "blonde",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "blonde hair",
+    "blue eyes",
+    "single horn",
+    "yellow horns",
+    "crown of thorns",
+    "pointy ears",
+    "long hair",
+    "very long hair"
+   ],
+   "src": "safebooru",
+   "thumb": "fleurdelys_wuthering_waves"
   },
   {
    "tag": "guinaifen_(honkai:_star_rail)",
@@ -59071,6 +59145,30 @@
    "tags": [],
    "src": "safebooru",
    "thumb": "miranda_nikke"
+  },
+  {
+   "tag": "eirudy",
+   "name": "eirudy",
+   "zh": "艾露迪",
+   "work": "witch springs",
+   "trigger": "eirudy, witch springs",
+   "pop": 62,
+   "hair": "silver",
+   "eyes": "red",
+   "tags": [
+    "1girl",
+    "silver hair",
+    "long hair",
+    "red eyes",
+    "hair between eyes",
+    "ahoge",
+    "white dress",
+    "sleeveless dress",
+    "black gloves",
+    "thighhighs"
+   ],
+   "src": "safebooru",
+   "thumb": "eirudy"
   },
   {
    "tag": "tove_(nikke)",
@@ -61951,6 +62049,36 @@
    ],
    "src": "manual",
    "thumb": "sunbringer_zenless_zone_zero"
+  },
+  {
+   "tag": "tsaritsa_(genshin_impact)",
+   "name": "tsaritsa (genshin impact)",
+   "zh": "冰之女皇·安娜丝塔夏",
+   "work": "genshin impact",
+   "trigger": "tsaritsa (genshin impact), genshin impact",
+   "pop": 0,
+   "hair": "grey",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "grey hair",
+    "long hair",
+    "sidelocks",
+    "blue eyes",
+    "pointy ears",
+    "blue tiara",
+    "blue gem",
+    "crystal earrings",
+    "white eyelashes",
+    "large breasts"
+   ],
+   "src": "manual",
+   "thumb": "tsaritsa_genshin_impact",
+   "lora": "Anima/角色/原神/tsaritsa__genshin_impact-step00000700.safetensors",
+   "lora_trigger": [
+    "tsaritsa (genshin impact)"
+   ],
+   "lora_base": "Anima"
   }
  ]
 }

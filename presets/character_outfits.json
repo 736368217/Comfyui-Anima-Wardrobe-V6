@@ -1,10 +1,10 @@
 {
  "_meta": {
   "schema": "anima-v5/character-outfits@1",
-  "updated_at": "2026-12-05 23:42:32",
-  "roles": 2540,
+  "updated_at": "2026-12-20 18:26:37",
+  "roles": 2545,
   "note": "角色服装预设（用户数据，不是构建产物 —— build_characters 重跑不会覆盖本文件）。\n每套 = tags（自由标签，走 extra 尾部通道，可写词库外的专属服装词）+ fields（写进对应字段）+ drop（闭麦哪些服装字段）。\n启用后该角色的服装字段全部闭麦、只出这套标签，随机抽不到别的衣服。\nlevel = 这套衣服的档位（0 = 全年龄）；引擎按它过档位闸门。\nverified = 是否经过真机实测（29B / 24 步 / 3 个种子）。\n默认 enabled 为空 = 未启用（服装仍随机）；在角色卡 👗 弹窗里手动选一套才锁定。",
-  "outfits": 2962
+  "outfits": 2988
  },
  "outfits": {
   "tifa_lockhart": {
@@ -1718,7 +1718,7 @@
    ]
   },
   "artoria_pendragon_(fate)": {
-   "enabled": "default",
+   "enabled": "",
    "list": [
     {
      "id": "default",
@@ -11676,7 +11676,7 @@
    ]
   },
   "shenhe_(genshin_impact)": {
-   "enabled": "frostflower_dew",
+   "enabled": "",
    "list": [
     {
      "id": "default",
@@ -15325,7 +15325,7 @@
    ]
   },
   "march_7th_(honkai:_star_rail)": {
-   "enabled": "winter_greetings",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -28789,7 +28789,7 @@
    ]
   },
   "zani_(wuthering_waves)": {
-   "enabled": "",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -30842,7 +30842,7 @@
    ]
   },
   "vivian_banshee": {
-   "enabled": "",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -41971,7 +41971,7 @@
    ]
   },
   "chisa_(wuthering_waves)": {
-   "enabled": "default",
+   "enabled": "",
    "list": [
     {
      "id": "default",
@@ -42498,7 +42498,7 @@
    ]
   },
   "aemeath_(wuthering_waves)": {
-   "enabled": "default",
+   "enabled": "",
    "list": [
     {
      "id": "default",
@@ -61118,7 +61118,7 @@
    ]
   },
   "cartethyia_(wuthering_waves)": {
-   "enabled": "",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -61148,6 +61148,40 @@
      ],
      "verified": true,
      "note": "Top100 批：safebooru 52 张 solo 统计（jewelry 56%, dress 50%, earrings 50%, skirt 25%）。待真机 1 张验收。2026-11-02 05:15 真机验收：12B/10 步/800×1424/保留三 LoRA，出图 1 张已归档。",
+     "official": true
+    },
+    {
+     "id": "unwritten_dreams",
+     "zh": "未书之梦·水手服",
+     "level": 0,
+     "tags": [
+      "serafuku",
+      "sailor collar",
+      "black sailor collar",
+      "white shirt",
+      "yellow neckerchief",
+      "blue pleated skirt",
+      "long sleeves",
+      "hair bow"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "note": "鸣潮活动「Second Coming of Solaris: Unwritten Dreams」官方换装。booru 只有 2 帖（cartethyia_(unwritten_dreams)_(wuthering_waves)），标签取自这 2 帖实测：serafuku / black sailor collar / white shirt / yellow neckerchief / blue skirt / long sleeves。⚠️ 未做真机三种子验收（verified=false）。",
      "official": true
     }
    ]
@@ -73677,7 +73711,7 @@
    ]
   },
   "cantarella_(wuthering_waves)": {
-   "enabled": "",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -84003,7 +84037,7 @@
    ]
   },
   "qingxiao_(wuthering_waves)": {
-   "enabled": "",
+   "enabled": "default",
    "list": [
     {
      "id": "default",
@@ -105009,6 +105043,194 @@
      "verified": false,
      "note": "来源：safebooru 词频（coat / fur_trim / black_coat / military 均 ≥0.5）。这是「挽昼女士」在剧情里最常见的军大衣形态，与三位分身的战斗装不同。",
      "official": true
+    }
+   ]
+  },
+  "fleurdelys_(wuthering_waves)": {
+   "enabled": "",
+   "list": [
+    {
+     "id": "default",
+     "zh": "共鸣解放·黑裙",
+     "level": 0,
+     "tags": [
+      "black dress",
+      "tabard",
+      "black gloves",
+      "black collar",
+      "bare shoulders",
+      "barefoot"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "note": "safebooru 100 帖统计（black_dress 27% / tabard 10% / black_gloves 10% / black_collar 19% / bare_shoulders 18% / barefoot 10%）。⚠️ 未做真机验收。",
+     "official": true
+    }
+   ]
+  },
+  "haibara_ai": {
+   "enabled": "",
+   "list": [
+    {
+     "id": "default",
+     "zh": "原作·红毛衣",
+     "level": 0,
+     "tags": [
+      "red sweater",
+      "turtleneck",
+      "long sleeves",
+      "dark skirt",
+      "loafers"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "note": "原作常服：红色高领毛衣 + 深色下身。safebooru 100 帖里 shirt 46 / dress 48 / jacket 28 / long_sleeves 37 —— 同人变体很多，这里取最稳的一档。⚠️ 未做真机验收。",
+     "official": true
+    }
+   ]
+  },
+  "miyano_shiho": {
+   "enabled": "",
+   "list": [
+    {
+     "id": "default",
+     "zh": "组织时期·白大褂",
+     "level": 0,
+     "tags": [
+      "labcoat",
+      "white coat",
+      "dark shirt",
+      "pants"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "note": "safebooru 100 帖统计（shirt 61% / long_sleeves 49% / jacket 41% / pants 33%）。白大褂是宫野志保的识别符号。⚠️ 未做真机验收。",
+     "official": true
+    }
+   ]
+  },
+  "eirudy": {
+   "enabled": "",
+   "list": [
+    {
+     "id": "default",
+     "zh": "原作·白无袖裙",
+     "level": 0,
+     "tags": [
+      "white dress",
+      "sleeveless dress",
+      "black elbow gloves",
+      "bare shoulders",
+      "black thighhighs",
+      "single thighhigh",
+      "asymmetrical legwear"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "note": "safebooru 26 帖统计（white_dress 10 / sleeveless_dress 10 / black_gloves 11 / elbow_gloves 13 / asymmetrical_legwear 11 / single_thighhigh 9）。⚠️ 腿袜必须不对称两条一起写；未做真机验收。",
+     "official": true
+    }
+   ]
+  },
+  "tsaritsa_(genshin_impact)": {
+   "enabled": "default",
+   "list": [
+    {
+     "id": "default",
+     "zh": "原作·至冬冰蓝毛领礼服",
+     "level": 0,
+     "tags": [
+      "blue dress",
+      "strapless dress",
+      "fur trim",
+      "detached collar",
+      "white collar",
+      "detached sleeves",
+      "blue sleeves",
+      "fur-trimmed sleeves",
+      "white gloves",
+      "elbow gloves",
+      "brooch"
+     ],
+     "fields": {},
+     "drop": [
+      "outfit",
+      "top",
+      "bottom",
+      "socks",
+      "sock_color",
+      "shoes",
+      "accessory",
+      "cloth_color",
+      "cloth_mat",
+      "cloth_state_sfw",
+      "cloth_nsfw",
+      "n_fabric",
+      "n_shoes_keep"
+     ],
+     "verified": false,
+     "official": true,
+     "note": "来源：LoRA 官方示例（blue dress with fur trim and detached sleeves / white elbow-length gloves / bare shoulders）+ safebooru 207 帖词频（fur_trim 62% · bare_shoulders 51% · detached_collar 35% · white_gloves 24% · elbow_gloves 14% · detached_sleeves 13% · blue_sleeves 7% · fur-trimmed_sleeves 7% · brooch 19%）。⚠️ 未做真机 29B 三验收，verified=false；缩略图用 1220 平涂工作流出。"
     }
    ]
   }

@@ -1,0 +1,12 @@
+{
+ "_meta": {
+  "schema": "anima-wardrobe-v4/char-level-cap@1",
+  "why": "角色级档位**上限**。引擎在角色确认后把整轮档位夹到 min(所选档, 上限)，夹完的场景自带让路（pinned_scene_id 会因 level 不匹配返回空）。缺省 = 该角色不限制，与改动前逐字节一致。",
+  "key": "角色 tag（与 char_feat.json 同口径，trigger 自动映射）",
+  "values": "0-4，对应 L0 sfw / L1 suggestive / L2 explicit / L3 hardcore / L4 extreme",
+  "added_at": "2026-12-11"
+ },
+ "caps": {
+  "haibara_ai": 0
+ }
+}

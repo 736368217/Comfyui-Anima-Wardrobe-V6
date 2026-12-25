@@ -563,7 +563,13 @@ def main():
         "sc_les_sm_pillory_duo", "sc_les_sm_wax_bound",
         "sc_les_sm_mutual_rope", "sc_les_sm_backtoback",
         "sc_les_sm_pet_leash", "sc_les_sm_collar_hold",
-        "sc_les_sm_enema_bound", "sc_les_sm_clamp_pull"}
+        "sc_les_sm_enema_bound", "sc_les_sm_clamp_pull",
+        # v6.49.0：L2–L4 扩充里「女性向双女 / 群像」5 条（用户口径：画面以女性为
+        #   主题重点）—— 双女 2 条（膝枕指尖 / 身后腰带）+ 多女群像 3 条
+        #   （床榻交叠 / 酒廊环绕 / 温泉包围），本来就是必要多人，登记进白名单。
+        "sc_l3_duo_yuri_knee_lap", "sc_l3_duo_yuri_strap",
+        "sc_l4_group_bed_tangle", "sc_l4_group_lounge_couch",
+        "sc_l4_group_onsen_circle"}
     # 特写里的「双女」组（舔阴 / 双女胸部 6 条）是必要多人，单独算，不参与这条
     bad_multi = [s["id"] for s in scenes
                  if s.get("count_lock") in MULTI_F and s["id"] not in WHITE_MULTI

@@ -1319,6 +1319,31 @@ def library_payload():
     for x in items:
         c = str(x.get("cat") or "")
         counts[c] = counts.get(c, 0) + 1
+    # v6.44.0：季节筛选（2026-12-20）。条目自带 `season`（spring / summer /
+    # autumn / winter，2026-12-17 的四季 80 套开始才有；老 195 套无此字段 = 只在
+    # 「全部」里出现）。这里按**当前条目**现算计数，不信任 `_meta.season_counts`
+    # 的旧值 —— 曾出现过 counts 停在旧值（见 _library_write 注释），现算不会漂。
+    # 季节表优先取 `_meta.seasons`（带中文名 + 风格说明），缺了就按标准四季兜底。
+    season_counts = {}
+    for x in items:
+        s = str(x.get("season") or "").strip().lower()
+        if s:
+            season_counts[s] = season_counts.get(s, 0) + 1
+    seasons = []
+    _raw_seasons = meta.get("seasons")
+    if isinstance(_raw_seasons, list):
+        for sd in _raw_seasons:
+            if isinstance(sd, dict) and str(sd.get("id") or "").strip():
+                seasons.append({
+                    "id": str(sd.get("id")).strip().lower(),
+                    "zh": str(sd.get("zh") or sd.get("id")).strip(),
+                    "desc": str(sd.get("desc") or ""),
+                })
+    if not seasons and season_counts:
+        _szh = {"spring": "春", "summer": "夏", "autumn": "秋", "winter": "冬"}
+        seasons = [{"id": k, "zh": _szh.get(k, k), "desc": ""}
+                   for k in ("spring", "summer", "autumn", "winter")
+                   if k in season_counts]
     ov = meta.get("overrides")
     if not isinstance(ov, dict):
         ov = {}
@@ -1342,6 +1367,9 @@ def library_payload():
         "categories": cats,
         "count": len(items),
         "counts": counts,
+        # v6.44.0：季节筛选（列表是按当前条目现算的，与 outfits[].season 同源）
+        "seasons": seasons,
+        "season_counts": season_counts,
         "outfits": items,
     }
 

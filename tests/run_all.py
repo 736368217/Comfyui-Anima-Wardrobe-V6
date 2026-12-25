@@ -87,6 +87,12 @@ def main():
         # v6.35.0：LoRA 服装触发词模式（控件顺序 / 关闭零漂移 / 全让位）
         ("LoRA 服装触发词模式（控件 / 零漂移 / 全让位 / 外貌保留）",
          [PY, "tests/check_v3_loraoutfit.py"]),
+        # v6.43.0：角色级档位上限（儿童体型角色锁档）
+        ("角色级档位上限（池过滤 / 前置夹档 / 高档场景让路 / 零漂移）",
+         [PY, "tests/check_v3_levelcap.py"]),
+        # v6.46.0：场景季节旁挂映射（场景搭配页季节筛选的数据源）
+        ("场景季节映射（文件一致 / 取值合法 / payload 字段 / 缺席兜底）",
+         [PY, "tests/check_v3_sceneseason.py"]),
     ]:
         rc, _ = run(title, cmd)
         results.append((title, rc))

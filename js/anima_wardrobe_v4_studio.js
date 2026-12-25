@@ -897,6 +897,17 @@ function buildPanel(node) {
     const s = String(c || "").trim();
     return OUTFIT_CAT_ALIAS[s] || s;
   }
+  /* v6.44.0：服装库季节筛选（用户 2026-12-20）。值域与后端 outfits[].season 同源
+     （spring / summer / autumn / winter）。只有 2026-12-17 追加的四季 80 套带
+     `season` 字段，老套装为空 = 只在「全部」里出现；未知值一律归一成 ""（不筛）。 */
+  const OUTFIT_SEASON_ZH = { spring: "春", summer: "夏", autumn: "秋", winter: "冬" };
+  function normOutfitSeason(s) {
+    const v = String(s || "").trim().toLowerCase();
+    return OUTFIT_SEASON_ZH[v] ? v : "";
+  }
+  function outfitSeasonZh(s) {
+    return OUTFIT_SEASON_ZH[normOutfitSeason(s)] || "";
+  }
   const _secIds = new Set(pools.sections.map((s) => s.id));
   /* v6.26.0：画幅初值 —— 三条取值链：记忆 > 工作流现况 > 默认 9:16。
      `per` 是"每个方向上次用过的比例"，套用场景时按推荐方向回取；
@@ -996,6 +1007,9 @@ function buildPanel(node) {
     sceneFavLoading: false,
     sceneQuery: (typeof _memo.sceneQuery === "string" ? _memo.sceneQuery : ""),
     sceneTheme: (typeof _memo.sceneTheme === "string" ? _memo.sceneTheme : ""),
+    /* v6.46.0：场景季节筛选（"" = 全部 / spring / summer / autumn / winter）。
+       只收窄「🎬 场景搭配」页浏览 —— 不影响随机抽取（scene_pick）、勾选池、套用与出图。 */
+    sceneSeason: normOutfitSeason(_memo.sceneSeason),
     sceneThemeAll: _memo.sceneThemeAll === true,
     // v3.44.0：题材筛选条整条收起态。默认**展开** —— 藏起来的新功能等于没有；
     // 用户收起过就记住（与 sceneGroup / sceneClosed 同一套记忆）。
@@ -1027,6 +1041,8 @@ function buildPanel(node) {
     outfitLibLoading: false,
     // 服装库页的筛选态（属于"界面"，随 weights._ui 记）
     outfitCat: normOutfitCat(typeof _memo.outfitCat === "string" ? _memo.outfitCat : ""),
+    /* v6.44.0：季节筛选（"" = 全部 / spring / summer / autumn / winter）。只收窄浏览，不影响池化与出图。 */
+    outfitSeason: normOutfitSeason(_memo.outfitSeason),
     /* v6.4.0：分类条默认**收起**（11 类平铺要占两行），点「▸ 展开分类」看全部。 */
     outfitCatOpen: !!_memo.outfitCatOpen,
     /* v6.5.1：干爽过滤词条明细默认展开（界面记忆，随 weights._ui 存）。 */
@@ -1794,6 +1810,7 @@ function buildPanel(node) {
       weaponCat: ui.weaponCat,
       outfitCat: ui.outfitCat,
       outfitCatOpen: ui.outfitCatOpen,
+      outfitSeason: ui.outfitSeason,
       dryDetailOpen: ui.dryDetailOpen,
       outfitQuery: ui.outfitQuery,
       outfitOpen: { ...ui.outfitOpen },
@@ -1805,6 +1822,7 @@ function buildPanel(node) {
       frameRatio: ui.frameRatio,
       frameMemo: { ...ui.frameMemo },
       sceneTheme: ui.sceneTheme,
+      sceneSeason: ui.sceneSeason,
       sceneThemeAll: ui.sceneThemeAll,
       // v3.44.0：两条筛选条的收起态（场景页题材 / 特写页部位）
       sceneThemeOpen: ui.sceneThemeOpen,
@@ -2039,6 +2057,9 @@ function buildPanel(node) {
   function writeSelected(list) {
     wset(node, "selected_roles", list.join("|"));
     app.graph.setDirtyCanvas(true, true);
+    /* v6.45.0：所有改已选角色的路径（点卡片 / chip × / 清除 / 随机抽 / 近景恢复）
+       都经这里，统一刷新右栏「已套用」的已选角色行（appliedBox 不存在时是空操作）。 */
+    refreshApplied();
   }
 
   /* ── 收藏（⭐）───────────────────────────────────────────────
@@ -2267,6 +2288,9 @@ function buildPanel(node) {
       .then((d) => {
         ui.chars = d;
         ui.charsLoading = false;
+        /* v6.45.0：右栏「已套用」里的已选角色要拿中文名 —— 角色表加载完再刷一次
+           （不刷新就一直显示原始 tag，看起来像"名字没取到"）。 */
+        refreshApplied();
         if (ui.tab === "chars") renderChars();
       })
       .catch((e) => {
@@ -5259,6 +5283,8 @@ function buildPanel(node) {
     if (sc._hay === undefined) {
       sc._hay = [
         sc.zh, sc.theme, sc.desc, sc.id, sc.part,
+        // v6.46.0：季节中文名也进搜索索引（搜「冬」能命中冬季场景）
+        outfitSeasonZh(sc.season),
         // v5.11.0：作品 / 武器也可搜（「朗基努斯」「EVA」「原神」都能命中）
         sc.work, sc.work_zh, sc.weapon, sc.weapon_en,
         (sc.fields || []).map((f) => f.lab + " " + f.en).join(" "),
@@ -5500,6 +5526,7 @@ function buildPanel(node) {
     }
 
     if (ui.sceneQuery || ui.sceneTheme || ui.sceneFavOnly || ui.sceneBg
+        || (ui.tab === "scenes" && ui.sceneSeason)
         || (ui.sceneAspect && ui.sceneAspect !== "all")) {
       const clr = document.createElement("button");
       clr.className = "av3-btn";
@@ -5509,6 +5536,7 @@ function buildPanel(node) {
         ui.sceneQuery = "";
         ui.sceneTheme = "";
         ui.sceneBg = "";            // v5.0.20：背景分类一并复位
+        ui.sceneSeason = "";        // v6.46.0：场景季节筛选一并复位
         ui.sceneFavOnly = false;
         ui.sceneAspect = "all";     // v5.0.1：比例筛选一并复位
         ui.sceneLimit = SCENE_PAGE;
@@ -5910,6 +5938,52 @@ function buildPanel(node) {
     cbar.appendChild(catToggle);
     left.appendChild(cbar);
 
+    /* ── v6.44.0：季节筛选条（用户 2026-12-20「插件服装库增加服装季节分类
+       筛选选项方便查看符合对应季节的服装」）──────────────────────────
+       · 春夏秋冬 + 全部，计数来自后端 `season_counts`（按 outfits[].season 现算）；
+       · **只收窄浏览**：不写服务端、不进抽签池、不影响出图口径 —— 与分类条在
+         池化态下"点一下改池子"的语义刻意分开（所以按钮没有 data-cat，池化代码不会碰它）；
+       · 数据里一套带 season 的都没有（老库）→ 整条不渲染，面板与之前逐像素一致。 */
+    const seasonCounts = (d.season_counts && typeof d.season_counts === "object")
+      ? d.season_counts : {};
+    const seasonList = (Array.isArray(d.seasons) ? d.seasons : [])
+      .filter((sd) => sd && sd.id && (
+        (Number(seasonCounts[normOutfitSeason(sd.id)] ?? seasonCounts[sd.id]) || 0) > 0
+        || normOutfitSeason(sd.id) === ui.outfitSeason));
+    if (seasonList.length) {
+      const sbar = document.createElement("div");
+      sbar.className = "av3-charbar";
+      sbar.id = "av3-outfitlib-seasons";
+      const stag = document.createElement("span");
+      stag.className = "av3-meta";
+      stag.style.cssText = "opacity:.75;font-size:11px;align-self:center";
+      stag.textContent = "季节：";
+      sbar.appendChild(stag);
+      const mkSeason = (sid, label, n, title) => {
+        const on = (ui.outfitSeason || "") === sid;
+        const b = document.createElement("button");
+        b.className = "av3-btn" + (on ? " pri" : "");
+        b.dataset.season = sid;
+        b.textContent = `${label} ${n}`;
+        b.title = title || "";
+        b.onclick = () => {
+          ui.outfitSeason = sid;
+          renderOutfitLibrary();
+        };
+        sbar.appendChild(b);
+      };
+      mkSeason("", "全部", items.length, "不按季节筛选（含未标注季节的套装）");
+      for (const sd of seasonList) {
+        const sid = normOutfitSeason(sd.id);
+        if (!sid) continue;
+        const n = Number(seasonCounts[sid] ?? seasonCounts[sd.id]) || 0;
+        const zh = sd.zh || outfitSeasonZh(sid);
+        mkSeason(sid, zh, n,
+          `${sd.desc || (zh + "季")}（仅筛选浏览${poolOn ? "，不改变抽签池" : ""}）`);
+      }
+      left.appendChild(sbar);
+    }
+
     /* 3) 搜索（多词 AND，命中中文名 / tags / 字段值） */
     const sbar = document.createElement("div");
     sbar.className = "av3-charbar";
@@ -5960,8 +6034,10 @@ function buildPanel(node) {
       if (poolOn) {
         if (poolCats.length && poolCats.indexOf(o.cat) < 0) return false;
       } else if (ui.outfitCat && o.cat !== ui.outfitCat) return false;
+      /* v6.44.0：季节筛选 —— 浏览态 / 池化态都只收窄列表，不改池子与出图 */
+      if (ui.outfitSeason && normOutfitSeason(o.season) !== ui.outfitSeason) return false;
       if (!toks.length) return true;
-      const hay = [o.zh, o.cat, String(o.note || "")]
+      const hay = [o.zh, o.cat, outfitSeasonZh(o.season), String(o.note || "")]
         .concat(o.tags || [])
         .concat(Object.values(o.fields || {}))
         .join(" ").toLowerCase();
@@ -5971,11 +6047,16 @@ function buildPanel(node) {
     note.className = "av3-meta";
     note.id = "av3-outfitlib-note";
     note.style.margin = "0 0 8px";
-    note.innerHTML = poolOn
+    const sNote = ui.outfitSeason
+      ? `季节筛选：<b>${outfitSeasonZh(ui.outfitSeason)}季</b>`
+        + `（仅收窄浏览${poolOn ? "，不改变抽签池" : ""}）`
+      : "";
+    note.innerHTML = (poolOn
       ? `池内 <b>${shown.length}</b> 套 · 每次运行从池里<b>换一套</b>；`
         + `点卡片 = <b>钉住</b>这一套并退出池化；▶ 看这套锁了哪些词。`
       : `共 <b>${shown.length}</b> 套 · 点卡片即<b>启用</b>（再点取消）；`
-        + `▶ 看这套锁了哪些词。档位不够的套装不会生效。`;
+        + `▶ 看这套锁了哪些词。档位不够的套装不会生效。`)
+      + (sNote ? `<br>${sNote}` : "");
     left.appendChild(note);
 
     const list = document.createElement("div");
@@ -6121,6 +6202,7 @@ function buildPanel(node) {
     const box = document.createElement("div");
     box.className = "av3-sec" + (on ? " on" : "") + (open ? " open" : "");
     box.dataset.outfit = o.id;
+    box.dataset.season = normOutfitSeason(o.season);
 
     const hd = document.createElement("div");
     hd.className = "hd";
@@ -6148,6 +6230,15 @@ function buildPanel(node) {
     nf.className = "av3-meta";
     nf.textContent = `${(o.tags || []).length} 词`;
     hd.appendChild(arw); hd.appendChild(t); hd.appendChild(th);
+    /* v6.44.0：季节徽标（只给带 season 的套装加，老套装不显示、不占位） */
+    const _szh = outfitSeasonZh(o.season);
+    if (_szh) {
+      const sz = document.createElement("span");
+      sz.className = "th";
+      sz.textContent = `【${_szh}】`;
+      sz.title = `季节：${_szh}季（可用上方「季节」条只看这一季）`;
+      hd.appendChild(sz);
+    }
     hd.appendChild(lv); hd.appendChild(nf);
     if (on) {
       const ok = document.createElement("span");
@@ -6298,6 +6389,14 @@ function buildPanel(node) {
           && th.indexOf("参考图") < 0;
       });
     }
+    /* v6.46.0：场景季节筛选（用户 2026-12-20）。只作用于「🎬 场景搭配」页，
+       且是**纯浏览**过滤 —— 不写服务端、不影响 scene_pick 随机池 / 勾选池 / 套用 / 出图。
+       计数从 basePreSeason（过完档位分组、未过季节）算，与题材条的计数口径一致。 */
+    const onlySceneTab = !onlyArt && !onlyWeapon && !onlyPose;
+    const basePreSeason = base;
+    if (onlySceneTab && ui.sceneSeason) {
+      base = base.filter((s) => normOutfitSeason(s.season) === ui.sceneSeason);
+    }
     const toks = sceneTokens(ui.sceneQuery);
     // v5.10.0：武器页不认场景页的题材筛选（串过来会把列表筛空），
     // 它自己的分类走下面 weaponCat 那条。
@@ -6325,6 +6424,7 @@ function buildPanel(node) {
     // 有筛选时，空档位不再占一行「这一档暂无预设」—— 那会把结果挤到屏幕外
     const filtering = !!(toks.length || ui.sceneTheme || ui.sceneFavOnly
       || (onlyArt && ui.sceneBg)
+      || (onlySceneTab && ui.sceneSeason)
       || grp !== "all"
       || (ui.sceneAspect && ui.sceneAspect !== "all"));
 
@@ -6585,6 +6685,57 @@ function buildPanel(node) {
       bbar.appendChild(bgBtn("", "🧱 全部背景"));
       for (const k of bgKeys) bbar.appendChild(bgBtn(k, k + " " + bgCnt[k]));
       left.appendChild(bbar);
+    }
+
+    /* ── v6.46.0：场景季节筛选条（用户 2026-12-20「场景搭配增加场景季节
+       分类筛选选项方便查看符合对应季节的场景」）────────────────────────
+       位置：题材条上方。计数从 basePreSeason 现算（过完档位分组、未过季节）；
+       没标季节的场景只在「全部」里出现。只渲染在「🎬 场景搭配」页 ——
+       姿势 / 艺术 / 武器页不认这一维。纯浏览：不写服务端、不影响随机抽取。 */
+    if (onlySceneTab) {
+      const seasonMeta = Array.isArray(d.seasons) ? d.seasons : [];
+      const scnt = {};
+      for (const s of basePreSeason) {
+        const ss = normOutfitSeason(s.season);
+        if (ss) scnt[ss] = (scnt[ss] || 0) + 1;
+      }
+      const seasonList = seasonMeta.filter((sd) => sd && sd.id
+        && ((scnt[normOutfitSeason(sd.id)] || 0) > 0
+            || normOutfitSeason(sd.id) === ui.sceneSeason));
+      if (seasonList.length) {
+        const sbar = document.createElement("div");
+        sbar.className = "av3-charbar";
+        sbar.id = "av3-scene-seasons";
+        const stab = document.createElement("span");
+        stab.className = "av3-meta";
+        stab.style.cssText = "opacity:.75;font-size:11px;align-self:center";
+        stab.textContent = "季节：";
+        sbar.appendChild(stab);
+        const mkS = (sid, label, n, title) => {
+          const b = document.createElement("button");
+          b.className = "av3-btn" + ((ui.sceneSeason || "") === sid ? " pri" : "");
+          b.dataset.season = sid;
+          b.textContent = `${label} ${n}`;
+          b.title = title || "";
+          b.onclick = () => {
+            ui.sceneSeason = sid;
+            ui.sceneLimit = SCENE_PAGE;
+            repaintScenePage("scenes");
+          };
+          sbar.appendChild(b);
+        };
+        mkS("", "全部", basePreSeason.length,
+          "不按季节筛选（含未标注季节的场景）；纯浏览，不影响随机抽取");
+        for (const sd of seasonList) {
+          const sid = normOutfitSeason(sd.id);
+          if (!sid) continue;
+          const n = scnt[sid] || 0;
+          const zh = sd.zh || outfitSeasonZh(sid);
+          mkS(sid, zh, n,
+            `${sd.desc || (zh + "季")}（仅筛选浏览，不影响随机抽取 / 出图）`);
+        }
+        left.appendChild(sbar);
+      }
     }
 
     const tbar = sceneThemeBar(base, "scenes");
@@ -7257,6 +7408,7 @@ function buildPanel(node) {
       // 卡片回到 v6.18 的高度（一屏能扫更多条）。
       + (ui.sceneThumb === false ? " notmb" : "");
     box.dataset.scene = sc.id;
+    box.dataset.season = normOutfitSeason(sc.season);
 
     const hd = document.createElement("div");
     hd.className = "hd";
@@ -7331,6 +7483,15 @@ function buildPanel(node) {
     nf.className = "av3-meta";
     nf.textContent = `${(sc.fields || []).length} 字段`;
     hd.appendChild(arw); hd.appendChild(t); hd.appendChild(th);
+    /* v6.46.0：季节徽标（只给标了 season 的场景加，未标不显示、不占位） */
+    const _sszh = outfitSeasonZh(sc.season);
+    if (_sszh) {
+      const ssn = document.createElement("span");
+      ssn.className = "th";
+      ssn.textContent = `【${_sszh}】`;
+      ssn.title = `季节：${_sszh}季（可用上方「季节」条只看这一季）`;
+      hd.appendChild(ssn);
+    }
     hd.appendChild(lv);
     /* v5.0.1：推荐画幅徽标。数据来自 presets/anima_v4_scene_aspects.json
        （旁挂映射，重跑 build_scenes 不会丢）；缺省 both。
@@ -8410,15 +8571,24 @@ function buildPanel(node) {
     const lo = activeLibOutfit();
     const ro = activeRoleOutfits();
     const rc = randomChannels();
+    /* v6.45.0：已选角色（用户 2026-12-20「UI界面右侧已套用增加显示已选择的角色」）。
+       数据源与角色库同一个控件 `selected_roles`（| 分隔的 tag）；中文名走 findChar
+       查角色库，角色表还没拉过就顺手拉一次（拉完 refreshApplied 再刷成中文名），
+       拉不到就退回原始 tag（绝不空白）。每人一行、各自带 ✕ —— 只移除那一位，
+       其余已选保留，与「清除已选角色」的批量语义分开。 */
+    const sel = selectedList();
+    if (sel.length && !ui.chars && !ui.charsLoading) loadChars();
 
     /* ⚠️ mkRow 原来写在 else 分支里 —— 随机通道行也要用，提到外面。
        `opt` 是 v6.22.0 新增：{ ch } 打 data-ch 供冒烟定位；
+       { role } 打 data-role 供冒烟定位已选角色行；
        { tab, tip } 让行内文字可点跳页（"查看"入口）。 */
     const mkRow = (icon, label, text, clearFn, clearTitle, opt) => {
       const o = opt || {};
       const row = document.createElement("div");
       row.className = "av3-applied-row";
       if (o.ch) row.dataset.ch = o.ch;
+      if (o.role) row.dataset.role = o.role;
       const t = document.createElement("span");
       t.className = "tx";
       t.appendChild(document.createTextNode(icon + " "));
@@ -8441,20 +8611,34 @@ function buildPanel(node) {
       box.appendChild(row);
     };
 
-    if (!sc && !lo && !ro.length && !rc.length) {
+    if (!sc && !lo && !ro.length && !rc.length && !sel.length) {
       const e = document.createElement("div");
       e.className = "av3-meta";
       e.id = "av3-applied-empty";
       e.textContent = "当前没有固定覆盖 —— 服装与场景都走随机。";
       box.appendChild(e);
     } else {
-      if (!sc && !lo && !ro.length) {
+      if (!sc && !lo && !ro.length && !sel.length) {
         // 没有固定覆盖、但随机开着：旧文案在这里会误导，改成点名"随机通道开着"
         const e = document.createElement("div");
         e.className = "av3-meta";
         e.id = "av3-applied-empty";
         e.textContent = "当前没有固定覆盖（服装走随机）；随机抽取已开启：";
         box.appendChild(e);
+      }
+      /* v6.45.0：已选角色排最前 —— 人物是谁比穿了什么更"套用" */
+      for (const r of sel) {
+        const c = findChar(r);
+        const nm = c ? (c.zh || c.name || r) : r;
+        mkRow("👤", "已选角色", nm,
+          () => {
+            writeSelected(selectedList().filter((t) => t !== r));
+            if (ui.tab === "chars") renderChars();
+            setStatus(`👤 已移除已选角色「${nm}」`, "ok");
+          },
+          `移除已选角色「${nm}」（其余已选保留）`,
+          { tab: "chars", role: r,
+            tip: `角色 tag：${r}\n点这一行去「角色库」页更换 / 取消已选` });
       }
       if (lo) {
         mkRow("👗", "服装库", (lo.zh || lo.id),
@@ -8489,13 +8673,13 @@ function buildPanel(node) {
     const hint = document.createElement("div");
     hint.className = "av3-meta";
     hint.style.cssText = "margin-top:5px;font-size:11px;opacity:.7";
-    const hasPinned = !!(sc || lo || ro.length);
+    const hasPinned = !!(sc || lo || ro.length || sel.length);
     /* v6.22.0：提示行按"有没有随机通道"分叉 —— 只有固定覆盖时保留原话 */
     hint.textContent = rc.length
       ? (hasPinned
         ? "上面是固定覆盖（与随机互斥）；🎬/🎯 是开着的随机通道，每次运行换一条，✕ 直接关掉。"
         : "🎬/🎯 是开着的随机通道：每次运行换一条，✕ 直接关掉（点行内文字可跳到该页）。")
-      : "这三项是服务端/节点里的固定覆盖，与「随机」互斥。";
+      : "这些是面板 / 服务端 / 节点里的固定覆盖，与「随机」互斥。";
     box.appendChild(hint);
   }
 

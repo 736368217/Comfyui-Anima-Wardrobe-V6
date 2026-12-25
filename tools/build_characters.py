@@ -106,6 +106,13 @@ CHAR_FIX = {
 #   · ⚠️ 只登记真实存在的 tag（`leg_ring` 那类不存在的写法写了也白写）。
 FORM_VARIANTS = {
     # ── 鸣潮 · 官方异格 / 形态 ──────────────────────────────────
+    # ⚠️ v6.43.0（2026-12-11）：芙露德莉斯是**卡提希娅的共鸣解放形态**
+    #    （「听骑士从心祈愿」化身），不是周本 BOSS 单开的角色 —— 但它正好
+    #    顶在 PLAYABLE_ROLES 白名单外面（白名单注释里那句"其余是芙露德莉斯
+    #    （周本头目）"就是把它挡掉的原因）。booru 实测 110 帖、与 cartethyia
+    #    共现 42%、single_horn 61 / crown_of_thorns 42 / yellow_horns 46，
+    #    够格单独成条，走形态通道放行。
+    "fleurdelys_(wuthering_waves)": "卡提希娅·芙露德莉斯",
     "yangyang_(xuanling)_(wuthering_waves)": "秧秧·玄翎",
     "female_rover_(perpetual_spark)_(wuthering_waves)": "女漂泊者·永焰",
     "denia_(breakdown)_(wuthering_waves)": "德妮娅·崩解",

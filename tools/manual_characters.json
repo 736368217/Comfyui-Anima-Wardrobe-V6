@@ -8,7 +8,10 @@
    "fx senshi kurumi-chan": "FX战士久留美",
    "arknights: endfield": "明日方舟：终末地",
    "bang dream!": "BanG Dream!",
-   "date a live": "约会大作战"
+   "date a live": "约会大作战",
+   "meitantei conan": "名侦探柯南",
+   "witch springs": "魔女之泉",
+   "genshin impact": "原神"
   },
   "added_at": "2026-10-31",
   "source": "用户自建（2026-10-28 联网核实），2026-10-31 姓名顺序改为 danbooru 写法"
@@ -3109,6 +3112,118 @@
    ],
    "src": "manual",
    "thumb": "sunbringer_zenless_zone_zero"
+  },
+  {
+   "tag": "fleurdelys_(wuthering_waves)",
+   "name": "fleurdelys",
+   "zh": "卡提希娅·芙露德莉斯",
+   "work": "wuthering waves",
+   "trigger": "fleurdelys, wuthering waves",
+   "pop": 264,
+   "hair": "blonde",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "blonde hair",
+    "blue eyes",
+    "single horn",
+    "yellow horns",
+    "crown of thorns",
+    "pointy ears"
+   ],
+   "src": "manual",
+   "thumb": "fleurdelys_wuthering_waves"
+  },
+  {
+   "tag": "haibara_ai",
+   "name": "haibara ai",
+   "zh": "灰原哀",
+   "work": "meitantei conan",
+   "trigger": "haibara ai, meitantei conan",
+   "pop": 2033,
+   "hair": "brown",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "brown hair",
+    "short hair",
+    "blue eyes",
+    "hair between eyes"
+   ],
+   "src": "manual",
+   "thumb": "haibara_ai"
+  },
+  {
+   "tag": "miyano_shiho",
+   "name": "miyano shiho",
+   "zh": "宫野志保",
+   "work": "meitantei conan",
+   "trigger": "miyano shiho, meitantei conan",
+   "pop": 487,
+   "hair": "brown",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "brown hair",
+    "short hair",
+    "blue eyes"
+   ],
+   "src": "manual",
+   "thumb": "miyano_shiho"
+  },
+  {
+   "tag": "eirudy",
+   "name": "eirudy",
+   "zh": "艾露迪",
+   "work": "witch springs",
+   "trigger": "eirudy, witch springs",
+   "pop": 62,
+   "hair": "silver",
+   "eyes": "red",
+   "tags": [
+    "1girl",
+    "silver hair",
+    "long hair",
+    "red eyes",
+    "hair between eyes",
+    "ahoge",
+    "white dress",
+    "sleeveless dress",
+    "black gloves",
+    "thighhighs"
+   ],
+   "src": "manual",
+   "thumb": "eirudy"
+  },
+  {
+   "tag": "tsaritsa_(genshin_impact)",
+   "name": "tsaritsa (genshin impact)",
+   "zh": "冰之女皇·安娜丝塔夏",
+   "work": "genshin impact",
+   "trigger": "tsaritsa (genshin impact), genshin impact",
+   "pop": 0,
+   "hair": "grey",
+   "eyes": "blue",
+   "tags": [
+    "1girl",
+    "grey hair",
+    "long hair",
+    "sidelocks",
+    "blue eyes",
+    "pointy ears",
+    "blue tiara",
+    "blue gem",
+    "crystal earrings",
+    "white eyelashes",
+    "large breasts"
+   ],
+   "src": "manual",
+   "thumb": "tsaritsa_genshin_impact",
+   "lora": "Anima/角色/原神/tsaritsa__genshin_impact-step00000700.safetensors",
+   "lora_trigger": [
+    "tsaritsa (genshin impact)"
+   ],
+   "lora_base": "Anima"
   }
  ]
 }

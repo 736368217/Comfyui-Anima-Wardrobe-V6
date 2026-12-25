@@ -70,3 +70,11 @@ desktop.ini
 #   git checkout -- presets/user_characters.json presets/user_favorites.json \
 #                   presets/user_presets.json presets/user_scene_favorites.json \
 #                   presets/user_work_favorites.json presets/scene_aspect_user.json
+
+# ── 开发期中间产物（2026-12-25 更新时补的入库边界）─────────────────
+# 角色缩略图制作时的整张截图目录（约 47 MB，源图已另存，不入库）。
+_thumbs_shots/
+# 旧版场景库的临时快照（已被 presets/anima_v4_scenes.json 取代）。
+presets/_tmp_current.json
+# 内部任务交接笔记（含本机工作上下文，不对外）。
+docs/任务交接_*.md

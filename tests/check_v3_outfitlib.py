@@ -123,6 +123,34 @@ ck("丝袜系全部含亮丝星点袜",
    all(any("glittery" in t for t in (o.get("tags") or [])) for o in _hos),
    str([o["id"] for o in _hos
         if not any("glittery" in t for t in (o.get("tags") or []))][:3]))
+
+# ── v6.44.0：季节筛选的数据源（面板季节条读 seasons / season_counts）────────
+_seasons = d.get("seasons") or []
+_scnt = d.get("season_counts") or {}
+_actual = {}
+for _o in items:
+    _s = str(_o.get("season") or "").strip().lower()
+    if _s:
+        _actual[_s] = _actual.get(_s, 0) + 1
+ck("季节表 = 春夏秋冬四类（来自 _meta.seasons）",
+   [s.get("id") for s in _seasons] == ["spring", "summer", "autumn", "winter"],
+   str([s.get("id") for s in _seasons]))
+ck("season_counts 与条目实际计数一致（按 outfits[].season 现算）",
+   _scnt == _actual, f"{_scnt} vs {_actual}")
+ck("合法季节取值只有 spring/summer/autumn/winter",
+   {str(o.get("season")) for o in items if o.get("season")}
+   <= {"spring", "summer", "autumn", "winter"},
+   str(sorted({str(o.get("season")) for o in items if o.get("season")})))
+# 旧的 `_meta.season_counts` 写错也不能影响返回值（与 counts 同一纪律：现算）
+_bad = json.load(open(TMP, encoding="utf-8"))
+_bad["_meta"]["season_counts"] = {"spring": 9999}
+with open(TMP, "w", encoding="utf-8") as _fh:
+    json.dump(_bad, _fh, ensure_ascii=False)
+_d3 = S.library_payload()
+ck("library_payload 的 season_counts 现算，不读 _meta.season_counts 旧值",
+   _d3.get("season_counts") == _actual and _d3["season_counts"].get("spring") != 9999,
+   str(_d3.get("season_counts")))
+shutil.copy(REAL, TMP)   # 立刻还原临时副本
 _COLORS = ("black", "white", "pale pink", "lavender", "pale burgundy")
 _cov = {c for c in _COLORS
         if any(c in t for o in _hos for t in (o.get("tags") or []))}

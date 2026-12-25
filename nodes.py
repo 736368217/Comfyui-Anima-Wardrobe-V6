@@ -129,7 +129,10 @@ def _global_state_fingerprint() -> str:
                  os.path.join(_preset, "anima_v4_pools.json"),
                  os.path.join(_preset, "anima_v4_scenes.json"),
                  os.path.join(_preset, "anima_v4_scene_aspects.json"),
-                 os.path.join(_preset, "anima_v4_characters.json"))
+                 os.path.join(_preset, "anima_v4_characters.json"),
+                 # v6.43.0：角色级档位上限表 —— 改一个数字就该让同 seed 重算，
+                 # 否则用户改完 cap 仍然拿到旧档位的正文（与内置库同理）。
+                 os.path.join(_preset, "char_level_cap.json"))
         bits = []
         for p in files:
             try:
@@ -830,6 +833,9 @@ def scenes_payload() -> dict:
             "zh": sc.get("zh", ""),
             "group": sc.get("group", ""),
             "theme": sc.get("theme", ""),
+            # v6.46.0：季节（春/夏/秋/冬）—— 旁挂映射 presets/anima_v4_scene_seasons.json，
+            # 未标 = 空串（只在「全部」里出现）。纯 UI 筛选，不进提示词。
+            "season": R.scene_season(sc["id"]),
             # v5.11.0：武器场景的「作品 → 武器」两级元数据。
             # ⚠️ 只做面板分类 / 卡片标题 / 搜索，**绝不进提示词正文** ——
             #    作品 tag 会带出该作品的角色脸，与用户点选的角色打架。
@@ -930,6 +936,13 @@ def scenes_payload() -> dict:
         "groups": groups,
         "level_groups": level_groups,
         "near_parts": near_parts,
+        # v6.46.0：季节筛选（春/夏/秋/冬）—— 与服装库同一套口径：季节表 + 计数
+        # 按当前 scenes 现算（不信任旁挂文件里缓存的 counts，改一条就重算）。
+        "seasons": R.scene_seasons_meta(),
+        "season_counts": {
+            sid: sum(1 for s in scenes if s.get("season") == sid)
+            for sid in ("spring", "summer", "autumn", "winter")
+        },
         "scenes": scenes,
         "counters": {
             "scenes": len(scenes),

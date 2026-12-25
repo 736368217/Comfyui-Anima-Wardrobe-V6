@@ -10373,6 +10373,1006 @@
        "zh": "花 · 踮脚摘枝",
        "en": "sc_pose_bloom_tiptoe_reach",
        "level": 0
+      },
+      {
+       "zh": "春 · 油菜花坡",
+       "en": "sc_season_spring_rapeseed_slope",
+       "level": 0
+      },
+      {
+       "zh": "春 · 紫藤花架",
+       "en": "sc_season_spring_wisteria_trellis",
+       "level": 0
+      },
+      {
+       "zh": "春 · 神社石阶落樱",
+       "en": "sc_season_spring_shrine_steps_petals",
+       "level": 0
+      },
+      {
+       "zh": "春 · 竹林小径",
+       "en": "sc_season_spring_bamboo_path",
+       "level": 0
+      },
+      {
+       "zh": "春 · 河畔长椅",
+       "en": "sc_season_spring_riverside_bench",
+       "level": 0
+      },
+      {
+       "zh": "春 · 青草野餐",
+       "en": "sc_season_spring_meadow_picnic",
+       "level": 0
+      },
+      {
+       "zh": "春 · 校门晨樱",
+       "en": "sc_season_spring_school_gate_morning",
+       "level": 0
+      },
+      {
+       "zh": "春 · 雨中杜鹃",
+       "en": "sc_season_spring_rainy_azalea",
+       "level": 0
+      },
+      {
+       "zh": "春 · 茶山梯田",
+       "en": "sc_season_spring_tea_terrace",
+       "level": 0
+      },
+      {
+       "zh": "春 · 花市集",
+       "en": "sc_season_spring_flower_market",
+       "level": 0
+      },
+      {
+       "zh": "春 · 古桥垂柳",
+       "en": "sc_season_spring_old_bridge_willow",
+       "level": 0
+      },
+      {
+       "zh": "春 · 晨光露台",
+       "en": "sc_season_spring_terrace_breakfast",
+       "level": 0
+      },
+      {
+       "zh": "春 · 郁金香花圃",
+       "en": "sc_season_spring_tulip_beds",
+       "level": 0
+      },
+      {
+       "zh": "春 · 草莓棚",
+       "en": "sc_season_spring_strawberry_greenhouse",
+       "level": 0
+      },
+      {
+       "zh": "春 · 阳台春植",
+       "en": "sc_season_spring_balcony_watering",
+       "level": 0
+      },
+      {
+       "zh": "春 · 黄昏河堤",
+       "en": "sc_season_spring_dusk_river_walk",
+       "level": 0
+      },
+      {
+       "zh": "春 · 春夜阳台（L1）",
+       "en": "sc_season_spring_night_balcony",
+       "level": 1
+      },
+      {
+       "zh": "春 · 春雨伞下回眸",
+       "en": "sc_season_spring_rain_umbrella_lookback",
+       "level": 0
+      },
+      {
+       "zh": "春 · 樱站台",
+       "en": "sc_season_spring_sakura_platform",
+       "level": 0
+      },
+      {
+       "zh": "春 · 花园薄衫午茶（L1）",
+       "en": "sc_season_spring_garden_offshoulder_tea",
+       "level": 1
+      },
+      {
+       "zh": "夏 · 西瓜田田埂",
+       "en": "sc_season_summer_watermelon_field",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 风铃缘侧",
+       "en": "sc_season_summer_windchime_engawa",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 海边巴士站",
+       "en": "sc_season_summer_coastal_bus_stop",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 向日葵车窗",
+       "en": "sc_season_summer_sunflower_train_window",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 海水浴场浅滩",
+       "en": "sc_season_summer_shallow_beach",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 天台汽水",
+       "en": "sc_season_summer_rooftop_soda",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 夏日祭捞金鱼",
+       "en": "sc_season_summer_matsuri_goldfish",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 神社祭典苹果糖",
+       "en": "sc_season_summer_shrine_apple_candy",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 萤火虫溪畔",
+       "en": "sc_season_summer_firefly_stream",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 海边灯塔日落",
+       "en": "sc_season_summer_lighthouse_sunset",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 白墙海湾小巷",
+       "en": "sc_season_summer_white_wall_alley",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 树荫吊床",
+       "en": "sc_season_summer_hammock_shade",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 冰店门口",
+       "en": "sc_season_summer_shaved_ice_shop",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 海堤自行车",
+       "en": "sc_season_summer_seawall_bicycle",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 夜海花火（L1）",
+       "en": "sc_season_summer_night_beach_fireworks",
+       "level": 1
+      },
+      {
+       "zh": "夏 · 黄昏泳池畔（L1）",
+       "en": "sc_season_summer_poolside_sundress",
+       "level": 1
+      },
+      {
+       "zh": "夏 · 紫阳花寺",
+       "en": "sc_season_summer_hydrangea_temple",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 瀑布凉风",
+       "en": "sc_season_summer_waterfall_mist",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 祭典灯笼长廊",
+       "en": "sc_season_summer_lantern_path_yukata",
+       "level": 0
+      },
+      {
+       "zh": "夏 · 防波堤白衫",
+       "en": "sc_season_summer_breakwater_blouse",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 枫林参道",
+       "en": "sc_season_autumn_maple_shrine_path",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 银杏大道",
+       "en": "sc_season_autumn_ginkgo_avenue",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 稻田收割后",
+       "en": "sc_season_autumn_rice_harvest",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 栗子铺门口",
+       "en": "sc_season_autumn_chestnut_stall",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 月见团子",
+       "en": "sc_season_autumn_moon_viewing",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 秋日神社石阶",
+       "en": "sc_season_autumn_autumn_shrine_steps",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 葡萄园",
+       "en": "sc_season_autumn_vineyard_row",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 山道云海",
+       "en": "sc_season_autumn_mountain_clouds",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 古民家缘侧",
+       "en": "sc_season_autumn_persimmon_veranda",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 万圣南瓜夜",
+       "en": "sc_season_autumn_halloween_pumpkins",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 枫叶温泉",
+       "en": "sc_season_autumn_maple_onsen",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 秋日书店",
+       "en": "sc_season_autumn_autumn_bookstore",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 栗林野餐",
+       "en": "sc_season_autumn_chestnut_picnic",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 枫叶车站",
+       "en": "sc_season_autumn_maple_station",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 苹果园",
+       "en": "sc_season_autumn_apple_orchard",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 残荷石桥",
+       "en": "sc_season_autumn_withered_lotus",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 咖啡馆露肩针织（L1）",
+       "en": "sc_season_autumn_cafe_offshoulder",
+       "level": 1
+      },
+      {
+       "zh": "秋 · 湖畔露肩针织（L1）",
+       "en": "sc_season_autumn_lake_offshoulder",
+       "level": 1
+      },
+      {
+       "zh": "秋 · 夜枫灯会",
+       "en": "sc_season_autumn_autumn_lantern_night",
+       "level": 0
+      },
+      {
+       "zh": "秋 · 清晨扫落叶",
+       "en": "sc_season_autumn_morning_leaf_sweeping",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪中露天温泉",
+       "en": "sc_season_winter_snow_onsen",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 圣诞集市",
+       "en": "sc_season_winter_christmas_market",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪国列车站台",
+       "en": "sc_season_winter_snow_country_platform",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 结冰湖面",
+       "en": "sc_season_winter_frozen_lake",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 初诣神社",
+       "en": "sc_season_winter_new_year_shrine",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪夜街灯",
+       "en": "sc_season_winter_snow_street_lamp",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 极光木屋",
+       "en": "sc_season_winter_aurora_cabin",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪径松林",
+       "en": "sc_season_winter_snow_pine_path",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 暖气咖啡馆",
+       "en": "sc_season_winter_warm_cafe_mug",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 滑雪场",
+       "en": "sc_season_winter_ski_slope",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 冰雕广场",
+       "en": "sc_season_winter_ice_sculpture_plaza",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪中亭台",
+       "en": "sc_season_winter_snow_pavilion",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 阳台热可可",
+       "en": "sc_season_winter_balcony_hot_cocoa",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪地篝火",
+       "en": "sc_season_winter_snow_bonfire",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 圣诞教堂",
+       "en": "sc_season_winter_christmas_church",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪夜电车暖窗",
+       "en": "sc_season_winter_snow_train_inside",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 雪见温泉（L1）",
+       "en": "sc_season_winter_snow_view_onsen",
+       "level": 1
+      },
+      {
+       "zh": "冬 · 除夕钟声",
+       "en": "sc_season_winter_new_year_eve_bell",
+       "level": 0
+      },
+      {
+       "zh": "冬 · 暖桌露肩毛衣（L1）",
+       "en": "sc_season_winter_kotatsu_offshoulder",
+       "level": 1
+      },
+      {
+       "zh": "冬 · 雪林木屋露台",
+       "en": "sc_season_winter_cabin_porch_snow",
+       "level": 0
+      },
+      {
+       "zh": "办公室 · 松开的领口（擦边 L2）",
+       "en": "sc_l2s_office_loose_collar",
+       "level": 2
+      },
+      {
+       "zh": "图书室 · 梯子上的裙摆（擦边 L2）",
+       "en": "sc_l2s_library_step_stool",
+       "level": 2
+      },
+      {
+       "zh": "教室 · 放学后的换衣（擦边 L2）",
+       "en": "sc_l2s_classroom_after_school",
+       "level": 2
+      },
+      {
+       "zh": "电车 · 拥挤的午后（擦边 L2）",
+       "en": "sc_l2s_train_door_hand",
+       "level": 2
+      },
+      {
+       "zh": "电梯 · 独处的几秒（擦边 L2）",
+       "en": "sc_l2s_elevator_floor_light",
+       "level": 2
+      },
+      {
+       "zh": "试衣间 · 半开的拉链（擦边 L2）",
+       "en": "sc_l2s_fitting_room_half_zip",
+       "level": 2
+      },
+      {
+       "zh": "更衣室 · 运动之后（擦边 L2）",
+       "en": "sc_l2s_changing_room_towel",
+       "level": 2
+      },
+      {
+       "zh": "阳台 · 晾衣时的风（擦边 L2）",
+       "en": "sc_l2s_balcony_laundry",
+       "level": 2
+      },
+      {
+       "zh": "巷口 · 夜风撩裙（擦边 L2）",
+       "en": "sc_l2s_alley_night_wind",
+       "level": 2
+      },
+      {
+       "zh": "天桥 · 霓虹下的裙角（擦边 L2）",
+       "en": "sc_l2s_bridge_neon_hem",
+       "level": 2
+      },
+      {
+       "zh": "咖啡馆 · 卡座里的开衫（擦边 L2）",
+       "en": "sc_l2s_cafe_booth_cardigan",
+       "level": 2
+      },
+      {
+       "zh": "神社 · 石阶回望（擦边 L2）",
+       "en": "sc_l2s_shrine_steps_kimono",
+       "level": 2
+      },
+      {
+       "zh": "玄关 · 弯腰换鞋（擦边 L2）",
+       "en": "sc_l2s_entryway_heels",
+       "level": 2
+      },
+      {
+       "zh": "走廊 · 靠墙喘息（擦边 L2）",
+       "en": "sc_l2s_corridor_open_jacket",
+       "level": 2
+      },
+      {
+       "zh": "楼梯间 · 提着裙摆（擦边 L2）",
+       "en": "sc_l2s_stairwell_skirt_up",
+       "level": 2
+      },
+      {
+       "zh": "天台 · 晒衣绳旁（擦边 L2）",
+       "en": "sc_l2s_rooftop_shirt_breeze",
+       "level": 2
+      },
+      {
+       "zh": "浴缸 · 湿透的衬衫（擦边 L2）",
+       "en": "sc_l2s_bath_wet_shirt",
+       "level": 2
+      },
+      {
+       "zh": "便利店 · 夜班收银（擦边 L2）",
+       "en": "sc_l2s_store_night_shift",
+       "level": 2
+      },
+      {
+       "zh": "舞台后 · 拉链滑落（擦边 L2）",
+       "en": "sc_l2s_stage_backstage_zip",
+       "level": 2
+      },
+      {
+       "zh": "卧室 · 灯下换装（擦边 L2）",
+       "en": "sc_l2s_bedroom_change_lamp",
+       "level": 2
+      },
+      {
+       "zh": "夜巷 · 掀起裙摆（露出 L2）",
+       "en": "sc_l2n_alley_dress_up",
+       "level": 2
+      },
+      {
+       "zh": "天台 · 敞开的衬衫（露出 L2）",
+       "en": "sc_l2n_rooftop_open_shirt_night",
+       "level": 2
+      },
+      {
+       "zh": "废墟 · 破窗前的敞开（露出 L2）",
+       "en": "sc_l2n_ruins_unbuttoned_ruin",
+       "level": 2
+      },
+      {
+       "zh": "桥洞 · 雨衣之下（露出 L2）",
+       "en": "sc_l2n_underpass_raincoat",
+       "level": 2
+      },
+      {
+       "zh": "办公室 · 丝袜破口（丝袜 L2）",
+       "en": "sc_l2n_office_torn_tights",
+       "level": 2
+      },
+      {
+       "zh": "玄关 · 黑丝与高跟（丝袜 L2）",
+       "en": "sc_l2n_hallway_black_tights",
+       "level": 2
+      },
+      {
+       "zh": "酒店 · 沙发上的黑丝（丝袜 L2）",
+       "en": "sc_l2n_hotel_sofa_pantyhose",
+       "level": 2
+      },
+      {
+       "zh": "教室 · 课桌下的黑丝（丝袜 L2）",
+       "en": "sc_l2n_classroom_pantyhose_desk",
+       "level": 2
+      },
+      {
+       "zh": "更衣室 · 帘缝之间（偷窥 L2）",
+       "en": "sc_l2n_peep_changing_curtain",
+       "level": 2
+      },
+      {
+       "zh": "公寓 · 未合的窗帘（偷窥 L2）",
+       "en": "sc_l2n_peep_apartment_window",
+       "level": 2
+      },
+      {
+       "zh": "电梯 · 监控回放（偷窥 L2）",
+       "en": "sc_l2n_peep_elevator_feed",
+       "level": 2
+      },
+      {
+       "zh": "第一人称 · 俯视自身坐姿（第一人称 L2）",
+       "en": "sc_l2n_pov_lap_sofa",
+       "level": 2
+      },
+      {
+       "zh": "第一人称 · 解开胸衣（第一人称 L2）",
+       "en": "sc_l2n_pov_bra_unhook",
+       "level": 2
+      },
+      {
+       "zh": "图书馆 · 透光衬衫（另类日常 L2）",
+       "en": "sc_l2n_daily_library_sheer",
+       "level": 2
+      },
+      {
+       "zh": "会议室 · 散会之后（另类日常 L2）",
+       "en": "sc_l2n_daily_meeting_after",
+       "level": 2
+      },
+      {
+       "zh": "前戏 · 床沿肩带滑落（前戏 L2）",
+       "en": "sc_l2n_foreplay_strap_bed",
+       "level": 2
+      },
+      {
+       "zh": "前戏 · 沙发上的等待（前戏 L2）",
+       "en": "sc_l2n_foreplay_sofa_wait",
+       "level": 2
+      },
+      {
+       "zh": "前戏 · 浴缸边沿（前戏 L2）",
+       "en": "sc_l2n_foreplay_bath_rim",
+       "level": 2
+      },
+      {
+       "zh": "自慰 · 淋浴间蹲姿（挖矿 L2）",
+       "en": "sc_msb_mine_shower_squat",
+       "level": 2
+      },
+      {
+       "zh": "自慰 · 书桌前深夜（挖矿 L2）",
+       "en": "sc_msb_mine_desk_night",
+       "level": 2
+      },
+      {
+       "zh": "前戏 · 腿上的乳交（前戏 L3）",
+       "en": "sc_l3_foreplay_lap_paizuri",
+       "level": 3
+      },
+      {
+       "zh": "前戏 · 办公桌下的手（前戏 L3）",
+       "en": "sc_l3_foreplay_desk_hand",
+       "level": 3
+      },
+      {
+       "zh": "前戏 · 浴缸边的腿（前戏 L3）",
+       "en": "sc_l3_foreplay_bath_ledge",
+       "level": 3
+      },
+      {
+       "zh": "丝袜 · 办公桌下的脚（丝袜 L3）",
+       "en": "sc_l3_socks_desk_foot",
+       "level": 3
+      },
+      {
+       "zh": "丝袜 · 撕开的连裤袜（丝袜 L3）",
+       "en": "sc_l3_socks_hotel_torn",
+       "level": 3
+      },
+      {
+       "zh": "丝袜 · 椅缚黑丝（丝袜 L3）",
+       "en": "sc_l3_socks_chair_shibari",
+       "level": 3
+      },
+      {
+       "zh": "NTR · 电话那头（NTR L3）",
+       "en": "sc_l3_ntr_phone_call",
+       "level": 3
+      },
+      {
+       "zh": "NTR · 窗帘缝外（NTR L3）",
+       "en": "sc_l3_ntr_curtain_gap",
+       "level": 3
+      },
+      {
+       "zh": "NTR · 无名指的戒痕（NTR L3）",
+       "en": "sc_l3_ntr_ring_mark",
+       "level": 3
+      },
+      {
+       "zh": "第一人称 · 骑乘对视（第一人称 L3）",
+       "en": "sc_l3_pov_cowgirl_front",
+       "level": 3
+      },
+      {
+       "zh": "第一人称 · 仰躺贴近（第一人称 L3）",
+       "en": "sc_l3_pov_missionary_close",
+       "level": 3
+      },
+      {
+       "zh": "第一人称 · 抬眼看你（第一人称 L3）",
+       "en": "sc_l3_pov_fellatio_lash",
+       "level": 3
+      },
+      {
+       "zh": "隐奸 · 被子下的起伏（隐奸 L3）",
+       "en": "sc_l3_hidden_blanket_ride",
+       "level": 3
+      },
+      {
+       "zh": "隐奸 · 课桌下的秘密（隐奸 L3）",
+       "en": "sc_l3_hidden_desk_secret",
+       "level": 3
+      },
+      {
+       "zh": "胁迫 · 楼梯间退路（胁迫 L3）",
+       "en": "sc_l3_coerce_stairwell",
+       "level": 3
+      },
+      {
+       "zh": "胁迫 · 巷尾的沉默（胁迫 L3）",
+       "en": "sc_l3_coerce_alley_deal",
+       "level": 3
+      },
+      {
+       "zh": "攻守反转 · 办公桌后的女王（攻守反转 L3）",
+       "en": "sc_l3_femdom_desk_queen",
+       "level": 3
+      },
+      {
+       "zh": "攻守反转 · 蒙眼的服从（攻守反转 L3）",
+       "en": "sc_l3_femdom_blindfold",
+       "level": 3
+      },
+      {
+       "zh": "攻守反转 · 反骑乘掌控（攻守反转 L3）",
+       "en": "sc_l3_femdom_reverse_cowgirl",
+       "level": 3
+      },
+      {
+       "zh": "调教 · 项圈与眼罩（调教 L3）",
+       "en": "sc_l3_train_collar_blindfold",
+       "level": 3
+      },
+      {
+       "zh": "调教 · 眼罩与铃（调教 L3）",
+       "en": "sc_l3_train_blindfold_bell",
+       "level": 3
+      },
+      {
+       "zh": "调教 · 跪坐的惩罚（调教 L3）",
+       "en": "sc_l3_train_clamps_kneel",
+       "level": 3
+      },
+      {
+       "zh": "双人 · 沙发后的环抱（双人正戏 L3）",
+       "en": "sc_l3_duo_sofa_back",
+       "level": 3
+      },
+      {
+       "zh": "双人 · 温泉池沿（双人正戏 L3）",
+       "en": "sc_l3_duo_onsen_edge",
+       "level": 3
+      },
+      {
+       "zh": "双女 · 膝枕与指尖（双人正戏 L3）",
+       "en": "sc_l3_duo_yuri_knee_lap",
+       "level": 3
+      },
+      {
+       "zh": "双女 · 后方的腰带（双人正戏 L3）",
+       "en": "sc_l3_duo_yuri_strap",
+       "level": 3
+      },
+      {
+       "zh": "束缚 · 椅背红绳（BDSM L3）",
+       "en": "sc_l3_bdsm_chair_rope",
+       "level": 3
+      },
+      {
+       "zh": "束缚 · 残垣口球（BDSM L3）",
+       "en": "sc_l3_bdsm_ruins_gag",
+       "level": 3
+      },
+      {
+       "zh": "户外露出 · 霓虹巷角（户外露出 L3）",
+       "en": "sc_l3_outdoor_alley_finger",
+       "level": 3
+      },
+      {
+       "zh": "户外露出 · 公园秋千（户外露出 L3）",
+       "en": "sc_l3_outdoor_park_swing",
+       "level": 3
+      },
+      {
+       "zh": "夜 · 阳台栏杆（夜景双人 L3）",
+       "en": "sc_l3_night_balcony_rail",
+       "level": 3
+      },
+      {
+       "zh": "夜 · 末班车厢（夜景双人 L3）",
+       "en": "sc_l3_night_last_train",
+       "level": 3
+      },
+      {
+       "zh": "电梯 · 楼层灯熄灭（密闭空间双人 L3）",
+       "en": "sc_l3_confined_elevator",
+       "level": 3
+      },
+      {
+       "zh": "厨房 · 流理台边（厨房双人 L3）",
+       "en": "sc_l3_kitchen_counter",
+       "level": 3
+      },
+      {
+       "zh": "厨房 · 灶台前的独处（厨房单人 L3）",
+       "en": "sc_l3_kitchen_solo_vibe",
+       "level": 3
+      },
+      {
+       "zh": "更衣室 · 储物柜前（更衣室单人 L3）",
+       "en": "sc_l3_changing_room_locker",
+       "level": 3
+      },
+      {
+       "zh": "温泉 · 雾中仰靠（温泉单人 L3）",
+       "en": "sc_l3_onsen_mist_recline",
+       "level": 3
+      },
+      {
+       "zh": "夜公园 · 灌木后（夜公园单人 L3）",
+       "en": "sc_l3_park_night_hedge",
+       "level": 3
+      },
+      {
+       "zh": "事后 · 窗边的余温（事后 L3）",
+       "en": "sc_l3_afterglow_pillow",
+       "level": 3
+      },
+      {
+       "zh": "异种 · 树根藤蔓（异种 L3）",
+       "en": "sc_l3_alien_vine_floor",
+       "level": 3
+      },
+      {
+       "zh": "潮吹 · 床上指腹（挖矿 L4）",
+       "en": "sc_msb_squirt_bed_fingers",
+       "level": 4
+      },
+      {
+       "zh": "潮吹 · 淋浴间的失控（挖矿 L4）",
+       "en": "sc_msb_squirt_shower_tile",
+       "level": 4
+      },
+      {
+       "zh": "潮吹 · 椅上的玩具（挖矿 L4）",
+       "en": "sc_msb_squirt_chair_armrest",
+       "level": 4
+      },
+      {
+       "zh": "潮吹 · 桌沿仰面（挖矿 L4）",
+       "en": "sc_msb_squirt_desk_edge",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 梁下悬吊（BDSM L4）",
+       "en": "sc_l4_bdsm_beam_hang",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 滴蜡与烛火（BDSM L4）",
+       "en": "sc_l4_bdsm_wax_candle",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 乳夹与垂链（BDSM L4）",
+       "en": "sc_l4_bdsm_clamps_chain",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 桌沿固定（BDSM L4）",
+       "en": "sc_l4_bdsm_table_fixed",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 床边牵绳（BDSM L4）",
+       "en": "sc_l4_bdsm_pet_leash_floor",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 球囊与后穴（BDSM L4）",
+       "en": "sc_l4_bdsm_bulb_rear",
+       "level": 4
+      },
+      {
+       "zh": "束缚 · 雾中背缚（BDSM L4）",
+       "en": "sc_l4_bdsm_fog_ruin_beam",
+       "level": 4
+      },
+      {
+       "zh": "物化 · 墙边的白浊（RBQ L4）",
+       "en": "sc_l4_rbq_alley_wall",
+       "level": 4
+      },
+      {
+       "zh": "物化 · 浴缸里的过量（RBQ L4）",
+       "en": "sc_l4_rbq_bath_excess",
+       "level": 4
+      },
+      {
+       "zh": "物化 · 床上的余白（RBQ L4）",
+       "en": "sc_l4_rbq_bed_blank",
+       "level": 4
+      },
+      {
+       "zh": "物化 · 墙角的失神（RBQ L4）",
+       "en": "sc_l4_rbq_ruin_corner",
+       "level": 4
+      },
+      {
+       "zh": "群像 · 沙发中央（群体 L4）",
+       "en": "sc_l4_rbq_group_couch",
+       "level": 4
+      },
+      {
+       "zh": "群像 · 吧台中央（群体 L4）",
+       "en": "sc_l4_rbq_group_bar",
+       "level": 4
+      },
+      {
+       "zh": "调教 · 沙发边的跪姿（调教 L4）",
+       "en": "sc_l4_train_couch_kneel",
+       "level": 4
+      },
+      {
+       "zh": "调教 · 烛光下的口球（调教 L4）",
+       "en": "sc_l4_train_hotel_gag",
+       "level": 4
+      },
+      {
+       "zh": "调教 · 床头的等待（调教 L4）",
+       "en": "sc_l4_train_cuff_headboard",
+       "level": 4
+      },
+      {
+       "zh": "悬吊 · 废墟横梁（悬吊 L4）",
+       "en": "sc_l4_suspend_ruin_beam",
+       "level": 4
+      },
+      {
+       "zh": "悬吊 · 舞台大字形（悬吊 L4）",
+       "en": "sc_l4_suspend_stage_spread",
+       "level": 4
+      },
+      {
+       "zh": "悬吊 · 布囊里的蜷缩（悬吊 L4）",
+       "en": "sc_l4_suspend_sack_curl",
+       "level": 4
+      },
+      {
+       "zh": "群像 · 寝床上的交叠（群体 L4）",
+       "en": "sc_l4_group_bed_tangle",
+       "level": 4
+      },
+      {
+       "zh": "群像 · 酒廊的环绕（群体 L4）",
+       "en": "sc_l4_group_lounge_couch",
+       "level": 4
+      },
+      {
+       "zh": "群像 · 温泉的包围（群体 L4）",
+       "en": "sc_l4_group_onsen_circle",
+       "level": 4
+      },
+      {
+       "zh": "第一人称 · 手中的牵绳（第一人称 L4）",
+       "en": "sc_l4_pov_leash_hand",
+       "level": 4
+      },
+      {
+       "zh": "第一人称 · 手中的蜡烛（第一人称 L4）",
+       "en": "sc_l4_pov_candle_pour",
+       "level": 4
+      },
+      {
+       "zh": "第一人称 · 手中的链条（第一人称 L4）",
+       "en": "sc_l4_pov_clamp_chain_hand",
+       "level": 4
+      },
+      {
+       "zh": "异种 · 祭坛上的触手（异种 L4）",
+       "en": "sc_l4_alien_altar_tentacle",
+       "level": 4
+      },
+      {
+       "zh": "异种 · 洞中水潭（异种 L4）",
+       "en": "sc_l4_alien_cave_pool",
+       "level": 4
+      },
+      {
+       "zh": "双人 · 墙边的潮吹（双人正戏 L4）",
+       "en": "sc_l4_duo_wall_squirt",
+       "level": 4
+      },
+      {
+       "zh": "双人 · 牵绳上的骑乘（双人正戏 L4）",
+       "en": "sc_l4_duo_leash_ride",
+       "level": 4
+      },
+      {
+       "zh": "双人 · 烛光下的失守（双人正戏 L4）",
+       "en": "sc_l4_duo_candle_cowgirl",
+       "level": 4
+      },
+      {
+       "zh": "户外露出 · 桥下的全裸（户外露出 L4）",
+       "en": "sc_l4_outdoor_bridge_naked",
+       "level": 4
+      },
+      {
+       "zh": "户外露出 · 天台围栏（户外露出 L4）",
+       "en": "sc_l4_outdoor_rooftop_leash",
+       "level": 4
+      },
+      {
+       "zh": "事后 · 床单上的水痕（事后 L4）",
+       "en": "sc_l4_afterglow_soaked_sheet",
+       "level": 4
+      },
+      {
+       "zh": "事后 · 沙发上的余痕（事后 L4）",
+       "en": "sc_l4_afterglow_couch_limp",
+       "level": 4
+      },
+      {
+       "zh": "物化 · 洗手台前的余痕（RBQ L4）",
+       "en": "sc_l4_rbq_bath_sink",
+       "level": 4
+      },
+      {
+       "zh": "调教 · 蒙眼牵绳（调教 L4）",
+       "en": "sc_l4_train_blindfold_leash",
+       "level": 4
       }
      ]
     },
@@ -16999,6 +17999,2374 @@
    ]
   },
   {
+   "id": "sc_l2n_alley_dress_up",
+   "level": 2,
+   "fields": [
+    "dof",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_classroom_pantyhose_desk",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_daily_library_sheer",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_daily_meeting_after",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_foreplay_bath_rim",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_foreplay_sofa_wait",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_foreplay_strap_bed",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fabric",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_hallway_black_tights",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_shoes_keep",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_hotel_sofa_pantyhose",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_office_torn_tights",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_shoes_keep",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_peep_apartment_window",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_peep_changing_curtain",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_peep_elevator_feed",
+   "level": 2,
+   "fields": [
+    "accessory",
+    "device",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_pov_bra_unhook",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_pov_lap_sofa",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2n_rooftop_open_shirt_night",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_ruins_unbuttoned_ruin",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2n_underpass_raincoat",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_alley_night_wind",
+   "level": 2,
+   "fields": [
+    "dof",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_balcony_laundry",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_bath_wet_shirt",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_bedroom_change_lamp",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_bridge_neon_hem",
+   "level": 2,
+   "fields": [
+    "accessory",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_cafe_booth_cardigan",
+   "level": 2,
+   "fields": [
+    "accessory",
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_changing_room_towel",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_classroom_after_school",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "eye_gaze",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_corridor_open_jacket",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_elevator_floor_light",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "eye_gaze",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_entryway_heels",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_fitting_room_half_zip",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "eye_gaze",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_library_step_stool",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_office_loose_collar",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "eye_gaze",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_rooftop_shirt_breeze",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_shrine_steps_kimono",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_stage_backstage_zip",
+   "level": 2,
+   "fields": [
+    "cloth_state_sfw",
+    "emotion",
+    "eye_gaze",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l2s_stairwell_skirt_up",
+   "level": 2,
+   "fields": [
+    "action",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_store_night_shift",
+   "level": 2,
+   "fields": [
+    "bottom",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l2s_train_door_hand",
+   "level": 2,
+   "fields": [
+    "accessory",
+    "cloth_state_sfw",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_afterglow_pillow",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_alien_vine_floor",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_bdsm_chair_rope",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_bdsm_ruins_gag",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_changing_room_locker",
+   "level": 3,
+   "fields": [
+    "bottom",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_coerce_alley_deal",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_coerce_stairwell",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_confined_elevator",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_duo_onsen_edge",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_duo_sofa_back",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_duo_yuri_knee_lap",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_duo_yuri_strap",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_femdom_blindfold",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_femdom_desk_queen",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_femdom_reverse_cowgirl",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_foreplay_bath_ledge",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_foreplay_desk_hand",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_foreplay_lap_paizuri",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_hidden_blanket_ride",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_hidden_desk_secret",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_kitchen_counter",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_kitchen_solo_vibe",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_night_balcony_rail",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_night_last_train",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_ntr_curtain_gap",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_ntr_phone_call",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_ntr_ring_mark",
+   "level": 3,
+   "fields": [
+    "accessory",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_onsen_mist_recline",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_outdoor_alley_finger",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_outdoor_park_swing",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_park_night_hedge",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_pov_cowgirl_front",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_pov_fellatio_lash",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_pov_missionary_close",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_socks_chair_shibari",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_shoes_keep",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "socks",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_socks_desk_foot",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_extra",
+    "n_orgasm",
+    "n_shoes_keep",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "socks",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l3_socks_hotel_torn",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "socks",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_train_blindfold_bell",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_train_clamps_kneel",
+   "level": 3,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l3_train_collar_blindfold",
+   "level": 3,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_afterglow_couch_limp",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_afterglow_soaked_sheet",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_alien_altar_tentacle",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_alien_cave_pool",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_beam_hang",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_bulb_rear",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_clamps_chain",
+   "level": 4,
+   "fields": [
+    "accessory",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_fog_ruin_beam",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_pet_leash_floor",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_table_fixed",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_bdsm_wax_candle",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_duo_candle_cowgirl",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_duo_leash_ride",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_duo_wall_squirt",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_group_bed_tangle",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_group_lounge_couch",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_group_onsen_circle",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_outdoor_bridge_naked",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_outdoor_rooftop_leash",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "pose_risque",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_pov_candle_pour",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_pov_clamp_chain_hand",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_pov_leash_hand",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_alley_wall",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_bath_excess",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_bath_sink",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_bed_blank",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_group_bar",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_group_couch",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_rbq_ruin_corner",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_cum",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_suspend_ruin_beam",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_suspend_sack_curl",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_suspend_stage_spread",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_train_blindfold_leash",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_train_couch_kneel",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_train_cuff_headboard",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_l4_train_hotel_gag",
+   "level": 4,
+   "fields": [
+    "arms_hands",
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
    "id": "sc_les_sm_anal_beads",
    "level": 4,
    "fields": [
@@ -17467,6 +20835,50 @@
    ]
   },
   {
+   "id": "sc_msb_mine_desk_night",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_msb_mine_shower_squat",
+   "level": 2,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_msb_mirror_check",
    "level": 2,
    "fields": [
@@ -17687,6 +21099,75 @@
    ]
   },
   {
+   "id": "sc_msb_squirt_bed_fingers",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_body",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_msb_squirt_chair_armrest",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_msb_squirt_desk_edge",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_pos",
+    "n_state",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_msb_squirt_dildo",
    "level": 4,
    "fields": [
@@ -17720,6 +21201,28 @@
     "scene_nl",
     "shoes",
     "viewpoint"
+   ]
+  },
+  {
+   "id": "sc_msb_squirt_shower_tile",
+   "level": 4,
+   "fields": [
+    "emotion",
+    "light_fx",
+    "mouth",
+    "n_act",
+    "n_exposure",
+    "n_extra",
+    "n_fluid",
+    "n_orgasm",
+    "n_state",
+    "n_theme",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
    ]
   },
   {
@@ -20682,6 +24185,144 @@
    ]
   },
   {
+   "id": "sc_season_autumn_apple_orchard",
+   "level": 0,
+   "fields": [
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_autumn_bookstore",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_autumn_lantern_night",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_autumn_shrine_steps",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_cafe_offshoulder",
+   "level": 1,
+   "fields": [
+    "accessory",
+    "bottom",
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_chestnut_picnic",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_chestnut_stall",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_autumn_garden_bench",
    "level": 0,
    "fields": [
@@ -20697,6 +24338,178 @@
    ]
   },
   {
+   "id": "sc_season_autumn_ginkgo_avenue",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_halloween_pumpkins",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_lake_offshoulder",
+   "level": 1,
+   "fields": [
+    "accessory",
+    "bottom",
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_maple_onsen",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_maple_shrine_path",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_maple_station",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_moon_viewing",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_morning_leaf_sweeping",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_mountain_clouds",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_autumn_mountain_path",
    "level": 0,
    "fields": [
@@ -20706,6 +24519,45 @@
     "pose_base",
     "scene_nl",
     "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_persimmon_veranda",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_rice_harvest",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
     "viewpoint",
     "weather"
    ]
@@ -20740,6 +24592,46 @@
    ]
   },
   {
+   "id": "sc_season_autumn_vineyard_row",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_autumn_withered_lotus",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_spring_balcony_tea",
    "level": 0,
    "fields": [
@@ -20749,6 +24641,45 @@
     "pose_base",
     "scene_nl",
     "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_balcony_watering",
+   "level": 0,
+   "fields": [
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_bamboo_path",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
     "viewpoint",
     "weather"
    ]
@@ -20769,6 +24700,128 @@
    ]
   },
   {
+   "id": "sc_season_spring_dusk_river_walk",
+   "level": 0,
+   "fields": [
+    "action",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_flower_market",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_garden_offshoulder_tea",
+   "level": 1,
+   "fields": [
+    "accessory",
+    "bottom",
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_meadow_picnic",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_night_balcony",
+   "level": 1,
+   "fields": [
+    "accessory",
+    "bottom",
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_old_bridge_willow",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_spring_park_picnic",
    "level": 0,
    "fields": [
@@ -20778,6 +24831,66 @@
     "pose_base",
     "scene_nl",
     "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_rain_umbrella_lookback",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_rainy_azalea",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_rapeseed_slope",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "action",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
     "viewpoint",
     "weather"
    ]
@@ -20793,6 +24906,201 @@
     "pose_base",
     "scene_nl",
     "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_riverside_bench",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_sakura_platform",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_school_gate_morning",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_shrine_steps_petals",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_strawberry_greenhouse",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_tea_terrace",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_terrace_breakfast",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_tulip_beds",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_spring_wisteria_trellis",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_breakwater_blouse",
+   "level": 0,
+   "fields": [
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
     "viewpoint",
     "weather"
    ]
@@ -20826,6 +25134,171 @@
    ]
   },
   {
+   "id": "sc_season_summer_coastal_bus_stop",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_firefly_stream",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_hammock_shade",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_hydrangea_temple",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_lantern_path_yukata",
+   "level": 0,
+   "fields": [
+    "action",
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_lighthouse_sunset",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_matsuri_goldfish",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_night_beach_fireworks",
+   "level": 1,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_poolside_sundress",
+   "level": 1,
+   "fields": [
+    "action",
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_summer_rooftop_shade",
    "level": 0,
    "fields": [
@@ -20833,6 +25306,99 @@
     "n_extra",
     "place",
     "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_rooftop_soda",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_seawall_bicycle",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_shallow_beach",
+   "level": 0,
+   "fields": [
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_shaved_ice_shop",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_shrine_apple_candy",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
     "scene_nl",
     "shot_size",
     "viewpoint",
@@ -20855,6 +25421,102 @@
    ]
   },
   {
+   "id": "sc_season_summer_sunflower_train_window",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_waterfall_mist",
+   "level": 0,
+   "fields": [
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_watermelon_field",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_white_wall_alley",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_summer_windchime_engawa",
+   "level": 0,
+   "fields": [
+    "arms_hands",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_winter_apartment_sill",
    "level": 0,
    "fields": [
@@ -20869,6 +25531,65 @@
    ]
   },
   {
+   "id": "sc_season_winter_aurora_cabin",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_balcony_hot_cocoa",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_cabin_porch_snow",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
    "id": "sc_season_winter_cafe_window",
    "level": 0,
    "fields": [
@@ -20876,6 +25597,138 @@
     "n_extra",
     "place",
     "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_christmas_church",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_christmas_market",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_frozen_lake",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_ice_sculpture_plaza",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_kotatsu_offshoulder",
+   "level": 1,
+   "fields": [
+    "accessory",
+    "bottom",
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_new_year_eve_bell",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_new_year_shrine",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "prop",
     "scene_nl",
     "shot_size",
     "viewpoint",
@@ -20906,6 +25759,197 @@
     "pose_base",
     "scene_nl",
     "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_ski_slope",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_bonfire",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_country_platform",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_onsen",
+   "level": 0,
+   "fields": [
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_pavilion",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_pine_path",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_street_lamp",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "action",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_train_inside",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_snow_view_onsen",
+   "level": 1,
+   "fields": [
+    "cloth_state_sfw",
+    "light_fx",
+    "n_extra",
+    "outfit",
+    "place",
+    "pose_base",
+    "scene_nl",
+    "shot_size",
+    "viewpoint",
+    "weather"
+   ]
+  },
+  {
+   "id": "sc_season_winter_warm_cafe_mug",
+   "level": 0,
+   "fields": [
+    "accessory",
+    "bottom",
+    "light_fx",
+    "n_extra",
+    "place",
+    "pose_base",
+    "prop",
+    "scene_nl",
+    "shoes",
+    "shot_size",
+    "socks",
+    "top",
     "viewpoint",
     "weather"
    ]
@@ -23289,6 +28333,6 @@
   "options": 1139,
   "roles": 222,
   "appear": 221,
-  "scenes": 801
+  "scenes": 1001
  }
 }

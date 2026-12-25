@@ -1,0 +1,686 @@
+{
+ "_meta": {
+  "schema": "anima-v6/scene-seasons@1",
+  "note": "场景季节旁挂映射（只标场景搭配页条目）。由 tools/build_scene_seasons.py 生成，可手工改 scenes[id].s / why；anima_v4_scenes.json 重建不会覆盖本文件。未列出的条目 = 不带季节线索，只在「全部」里出现。",
+  "generated_by": "tools/build_scene_seasons.py",
+  "counts": {
+   "spring": 36,
+   "summer": 67,
+   "autumn": 29,
+   "winter": 30
+  },
+  "count": 162
+ },
+ "seasons": [
+  {
+   "id": "spring",
+   "zh": "春",
+   "desc": "樱花 / 花田 / 踏青 / 花下野餐"
+  },
+  {
+   "id": "summer",
+   "zh": "夏",
+   "desc": "海边 / 泳池 / 向日葵 / 浴衣 / 花火祭典"
+  },
+  {
+   "id": "autumn",
+   "zh": "秋",
+   "desc": "红叶 / 银杏 / 落叶 / 麦田 / 夜神社落叶"
+  },
+  {
+   "id": "winter",
+   "zh": "冬",
+   "desc": "雪原 / 雪夜 / 初雪 / 极光 / 窗边热饮"
+  }
+ ],
+ "scenes": {
+  "sc_shrine_walk": {
+   "s": "spring",
+   "why": "关键词「樱花」"
+  },
+  "sc_beach_midsummer": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_snow_field_scarf": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_night_matsuri": {
+   "s": "summer",
+   "why": "关键词「夏日」"
+  },
+  "sc_night_snow_street": {
+   "s": "winter",
+   "why": "关键词「雪夜」"
+  },
+  "sc_night_lighthouse": {
+   "s": "summer",
+   "why": "关键词「夜海」"
+  },
+  "sc_ccc_night_beach": {
+   "s": "summer",
+   "why": "关键词「海滩」"
+  },
+  "sc_panorama_park": {
+   "s": "autumn",
+   "why": "关键词「落叶」"
+  },
+  "sc_flower_field": {
+   "s": "spring",
+   "why": "关键词「花田」"
+  },
+  "sc_poolside_summer": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_poolside_microbikini": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_beach_volley": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_pool_ladder": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_surf_board": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_float_ring": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_shower_peek": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_watergun_fight": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_jk_bike_ride": {
+   "s": "summer",
+   "why": "关键词「seaside」"
+  },
+  "sc_wide_beach_dusk": {
+   "s": "summer",
+   "why": "关键词「海边」"
+  },
+  "sc_wide_lighthouse": {
+   "s": "summer",
+   "why": "关键词「海崖」"
+  },
+  "sc_wide_snow_field": {
+   "s": "winter",
+   "why": "关键词「雪原」"
+  },
+  "sc_wide_flower_wind": {
+   "s": "spring",
+   "why": "关键词「花田」"
+  },
+  "sc_wide_shrine_sakura": {
+   "s": "spring",
+   "why": "关键词「樱吹雪」"
+  },
+  "sc_sakura_street_lookback": {
+   "s": "spring",
+   "why": "关键词「樱花」"
+  },
+  "sc_n2_pool_bikini_pull": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_night_shrine_torii": {
+   "s": "autumn",
+   "why": "关键词「fallen leaves」"
+  },
+  "sc_ccc_night_shrine": {
+   "s": "autumn",
+   "why": "关键词「fallen leaves」"
+  },
+  "sc_exp_night_beach": {
+   "s": "summer",
+   "why": "关键词「夜海」"
+  },
+  "sc_n2_beach_sarong_slip": {
+   "s": "summer",
+   "why": "关键词「海滩」"
+  },
+  "sc_n2_shrine_obi_loose": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_season_spring_river_walk": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_park_picnic": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_crosswalk": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_balcony_tea": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_summer_sunflower": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_bus_stop": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_rooftop_shade": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_cafe_iced": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_autumn_street_leaves": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_shrine_maple": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_garden_bench": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_mountain_path": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_winter_park_snow": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_river_bank": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_cafe_window": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_apartment_sill": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_ccc_poolside_night": {
+   "s": "summer",
+   "why": "关键词「泳池」"
+  },
+  "sc_k2_dune": {
+   "s": "summer",
+   "why": "关键词「海岸」"
+  },
+  "sc_k2_river_boat": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_k2_coast_balcony": {
+   "s": "summer",
+   "why": "关键词「海景」"
+  },
+  "sc_k2_coast_lookout": {
+   "s": "summer",
+   "why": "关键词「beach」"
+  },
+  "sc_k2_coast_pier": {
+   "s": "summer",
+   "why": "关键词「海风」"
+  },
+  "sc_k2_coast_pool_edge": {
+   "s": "summer",
+   "why": "关键词「泳池」"
+  },
+  "sc_k2_coast_shower": {
+   "s": "summer",
+   "why": "关键词「海边」"
+  },
+  "sc_k2_coast_surf": {
+   "s": "summer",
+   "why": "关键词「浪线」"
+  },
+  "sc_k2_coast_tide_pool": {
+   "s": "summer",
+   "why": "关键词「潮池」"
+  },
+  "sc_k2_first_snow": {
+   "s": "winter",
+   "why": "关键词「初雪」"
+  },
+  "sc_k2_ginkgo_walk": {
+   "s": "autumn",
+   "why": "关键词「银杏」"
+  },
+  "sc_k2_hanabi_after": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_k2_hanabi_apple": {
+   "s": "summer",
+   "why": "关键词「苹果糖」"
+  },
+  "sc_k2_hanabi_bank": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_k2_hanabi_fan": {
+   "s": "summer",
+   "why": "关键词「团扇」"
+  },
+  "sc_k2_hanabi_goldfish": {
+   "s": "summer",
+   "why": "关键词「捞金鱼」"
+  },
+  "sc_k2_hanabi_mask": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_k2_hanabi_pov": {
+   "s": "summer",
+   "why": "关键词「花火」"
+  },
+  "sc_k2_cliff_edge": {
+   "s": "summer",
+   "why": "关键词「海崖」"
+  },
+  "sc_k2_hanabi_steps": {
+   "s": "summer",
+   "why": "关键词「浴衣」"
+  },
+  "sc_k2_hanabi_yatai": {
+   "s": "summer",
+   "why": "关键词「屋台」"
+  },
+  "sc_k2_high_noon": {
+   "s": "summer",
+   "why": "关键词「蝉」"
+  },
+  "sc_k2_north_light": {
+   "s": "winter",
+   "why": "关键词「极光」"
+  },
+  "sc_k2_petal_line": {
+   "s": "spring",
+   "why": "关键词「樱线」"
+  },
+  "sc_k2_pier_end": {
+   "s": "summer",
+   "why": "关键词「beach」"
+  },
+  "sc_k2_school_pool": {
+   "s": "summer",
+   "why": "关键词「泳池」"
+  },
+  "sc_k2_solitary_tree": {
+   "s": "winter",
+   "why": "关键词「雪原」"
+  },
+  "sc_k2_tidal_flat": {
+   "s": "summer",
+   "why": "关键词「潮间」"
+  },
+  "sc_k2_wheat_field": {
+   "s": "autumn",
+   "why": "关键词「麦田」"
+  },
+  "sc_bloom_peek_through": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_bloom_offer_flower": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_bloom_armful": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_bloom_flower_crown": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_bloom_pick_bend": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_bloom_petals_hair": {
+   "s": "spring",
+   "why": "theme=花·人物交互"
+  },
+  "sc_season_spring_rapeseed_slope": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_wisteria_trellis": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_shrine_steps_petals": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_bamboo_path": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_riverside_bench": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_meadow_picnic": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_school_gate_morning": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_rainy_azalea": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_tea_terrace": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_flower_market": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_old_bridge_willow": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_terrace_breakfast": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_tulip_beds": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_strawberry_greenhouse": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_balcony_watering": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_dusk_river_walk": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_night_balcony": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_rain_umbrella_lookback": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_sakura_platform": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_spring_garden_offshoulder_tea": {
+   "s": "spring",
+   "why": "theme=春"
+  },
+  "sc_season_summer_watermelon_field": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_windchime_engawa": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_coastal_bus_stop": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_sunflower_train_window": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_shallow_beach": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_rooftop_soda": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_matsuri_goldfish": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_shrine_apple_candy": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_firefly_stream": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_lighthouse_sunset": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_white_wall_alley": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_hammock_shade": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_shaved_ice_shop": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_seawall_bicycle": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_night_beach_fireworks": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_poolside_sundress": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_hydrangea_temple": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_waterfall_mist": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_lantern_path_yukata": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_summer_breakwater_blouse": {
+   "s": "summer",
+   "why": "theme=夏"
+  },
+  "sc_season_autumn_maple_shrine_path": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_ginkgo_avenue": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_rice_harvest": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_chestnut_stall": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_moon_viewing": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_autumn_shrine_steps": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_vineyard_row": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_mountain_clouds": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_persimmon_veranda": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_halloween_pumpkins": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_maple_onsen": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_autumn_bookstore": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_chestnut_picnic": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_maple_station": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_apple_orchard": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_withered_lotus": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_cafe_offshoulder": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_lake_offshoulder": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_autumn_lantern_night": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_autumn_morning_leaf_sweeping": {
+   "s": "autumn",
+   "why": "theme=秋"
+  },
+  "sc_season_winter_snow_onsen": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_christmas_market": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_country_platform": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_frozen_lake": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_new_year_shrine": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_street_lamp": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_aurora_cabin": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_pine_path": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_warm_cafe_mug": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_ski_slope": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_ice_sculpture_plaza": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_pavilion": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_balcony_hot_cocoa": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_bonfire": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_christmas_church": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_train_inside": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_snow_view_onsen": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_new_year_eve_bell": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_kotatsu_offshoulder": {
+   "s": "winter",
+   "why": "theme=冬"
+  },
+  "sc_season_winter_cabin_porch_snow": {
+   "s": "winter",
+   "why": "theme=冬"
+  }
+ }
+}

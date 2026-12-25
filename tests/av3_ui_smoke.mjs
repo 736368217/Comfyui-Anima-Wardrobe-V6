@@ -1266,6 +1266,17 @@ ck("点卡片写入 selected_roles", roleWidget() === t0, roleWidget());
 ck("选中卡片高亮 + 打勾",
   cardOf(t0).classList.contains("on") && !!cardOf(t0).querySelector(".tick"));
 ck("chips 显示已选角色", panel.querySelectorAll(".av3-chip").length === 1);
+/* v6.45.0：右栏「已套用」显示已选角色（用户 2026-12-20） */
+const roleApplied = () => [...panel.querySelectorAll('#av3-applied .av3-applied-row[data-role]')];
+const zhOfTag = (tag) => {
+  const c = (CHAR_FIX.characters || []).find((x) => x.tag === tag) || {};
+  return c.zh || c.name || tag;
+};
+ck("右栏「已套用」出现已选角色行（显示中文名）",
+  roleApplied().length === 1 && roleApplied()[0].dataset.role === t0
+  && /已选角色/.test(roleApplied()[0].textContent || "")
+  && roleApplied()[0].textContent.includes(zhOfTag(t0)),
+  roleApplied()[0]?.textContent || panel.querySelector("#av3-applied")?.textContent || "");
 ck("人数预览 = 1girl solo（当前档位 sfw）",
   panel.querySelector(".av3-chips").textContent.includes("1girl, solo"),
   panel.querySelector(".av3-chips").textContent);
@@ -1277,10 +1288,17 @@ ck("两位角色写入两个 tag（| 分隔）",
 ck("两位 + 全年龄档 → 预览 2girls, multiple girls（不用 yuri）",
   panel.querySelector(".av3-chips").textContent.includes("2girls, multiple girls"),
   panel.querySelector(".av3-chips").textContent);
+ck("选第 2 位 → 右栏已选角色变成 2 行（各自带 ✕）",
+  roleApplied().length === 2
+  && roleApplied().every((r) => !!r.querySelector(".av3-applied-x")),
+  `${roleApplied().length} 行`);
 
 // 再点一次取消
 cardOf(t1).click();
 ck("再点一次取消选中", roleWidget() === t0, roleWidget());
+ck("取消一位 → 右栏对应行消失、剩下那行还在",
+  roleApplied().length === 1 && roleApplied()[0].dataset.role === t0,
+  roleApplied().map((r) => r.dataset.role).join("|"));
 cardOf(t1).click();
 
 // 三位 → 群像
@@ -1312,6 +1330,17 @@ ck("切档位不会把角色库页顶掉", panel.querySelectorAll(".av3-card").l
   .click();
 ck("一键清除已选角色", roleWidget() === "", JSON.stringify(roleWidget()));
 ck("清除后 chips 清空", panel.querySelectorAll(".av3-chip").length === 0);
+ck("清除后右栏已选角色行全部消失", roleApplied().length === 0,
+  `${roleApplied().length} 行`);
+/* v6.45.0：右栏每行的 ✕ 只移除那一位（与「清除已选角色」批量清分开） */
+cardOf(t0).click();
+ck("再选一位 → 右栏恢复 1 行已选角色", roleApplied().length === 1,
+  `${roleApplied().length} 行`);
+roleApplied()[0]?.querySelector(".av3-applied-x")?.click();
+await sleep(40);
+ck("点右栏角色行 ✕ → 只移除该角色（selected_roles 清空 + 行消失）",
+  roleWidget() === "" && roleApplied().length === 0,
+  `sel=${JSON.stringify(roleWidget())} rows=${roleApplied().length}`);
 
 /* ── 10.5.5 🎲 按当前筛选（作品 IP）随机抽角色（v3.8.0）──────────── */
 // 候选池 = 当前的「作品筛选 + 关键词」结果，所以先用一个已知作品做精确断言。
@@ -2747,6 +2776,59 @@ await pickLibCat("");
 ck("点「全部」恢复全量", libCards().length === LIB_FIX.outfits.length,
   `${libCards().length}`);
 
+/* ── v6.44.0：服装库季节筛选（用户 2026-12-20）─────────────────────
+   守五件事：① 季节条在分类条下，= 全部 + 每个有数据的季节；
+   ② 点季节只剩该季套装，卡片带【季】徽标 + dataset.season；
+   ③ 与分类筛选 AND 叠加；④ 点「全部」恢复全量，且**不改抽签池 / 出图态**；
+   ⑤ 选中的季节只作为界面记忆（_ui.outfitSeason）随关闭写入。 */
+const seasonBtns = () => [...panel.querySelectorAll("#av3-outfitlib-seasons button[data-season]")];
+const libSeasonIds = (LIB_FIX.seasons || []).map((s) => s.id)
+  .filter((id) => ((LIB_FIX.season_counts || {})[id] || 0) > 0);
+ck("季节筛选条已渲染（季节：全部 + 春夏秋冬）",
+  !!panel.querySelector("#av3-outfitlib-seasons")
+  && seasonBtns().length === libSeasonIds.length + 1 && libSeasonIds.length === 4,
+  `${seasonBtns().map((b) => b.textContent).join("|")}`);
+ck("默认选中「全部」（首个按钮 pri，其余未选）",
+  seasonBtns()[0]?.dataset.season === "" && seasonBtns()[0]?.classList.contains("pri"),
+  seasonBtns().map((b) => `${b.dataset.season}:${b.className}`).join("|"));
+const pickSeason = async (sid) => {
+  seasonBtns().find((b) => b.dataset.season === sid)?.click();
+  await sleep(50);
+};
+const szN = (sid) => (LIB_FIX.outfits || []).filter((o) => o.season === sid).length;
+ck("夹具里冬季服装条数 > 0（否则下面测的是空）", szN("winter") > 0, `winter=${szN("winter")}`);
+await pickSeason("winter");
+ck("点「冬」只留 season=winter 的套装（条数 = 夹具里该季条数）",
+  libCards().length === szN("winter") && libCards().length > 0
+  && libCards().every((c) => c.dataset.season === "winter"),
+  `${libCards().length} vs ${szN("winter")}`);
+ck("冬季卡片标题带【冬】季节徽标",
+  libCards().length > 0
+  && libCards().every((c) => /【冬】/.test(c.querySelector(".hd")?.textContent || "")),
+  libCards()[0]?.querySelector(".hd")?.textContent?.slice(0, 48));
+ck("选中季节按钮高亮 pri，状态行写明「仅收窄浏览」",
+  seasonBtns().find((b) => b.dataset.season === "winter")?.classList.contains("pri")
+  && /季节筛选/.test(panel.querySelector("#av3-outfitlib-note")?.textContent || "")
+  && /仅收窄浏览/.test(panel.querySelector("#av3-outfitlib-note")?.textContent || ""),
+  panel.querySelector("#av3-outfitlib-note")?.textContent || "");
+/* 季节 + 分类 = AND（先选冬季，再点「日常休闲」） */
+catBtns().find((b) => b.dataset.cat === "casual")?.click();
+await sleep(50);
+const wcN = (LIB_FIX.outfits || []).filter((o) => o.season === "winter" && o.cat === "casual").length;
+ck("季节 × 分类是 AND（冬 + 日常休闲）",
+  libCards().length === wcN && wcN > 0
+  && libCards().every((c) => c.dataset.season === "winter"),
+  `${libCards().length} vs ${wcN}`);
+await pickLibCat("");
+ck("分类回「全部」后仍保持冬季筛选", libCards().length === szN("winter"),
+  `${libCards().length} vs ${szN("winter")}`);
+await pickSeason("");
+ck("季节回「全部」恢复全量", libCards().length === LIB_FIX.outfits.length,
+  `${libCards().length}`);
+ck("季节筛选未触碰池化 / 启用态（纯浏览）",
+  LIB_POOL.on === false && !CALLS.some((c) => c.url.endsWith("/outfit-library/pool")),
+  JSON.stringify({ poolOn: LIB_POOL.on }));
+
 libCards()[0].querySelector(".hd").click();
 await sleep(80);
 ck("点卡片发出 /outfit-library/enable",
@@ -3218,6 +3300,71 @@ await sleep(60);
 tabByText("场景搭配").click();
 await sleep(80);
 
+/* ── v6.46.0：场景搭配季节筛选（用户 2026-12-20）──────────────────────
+   守：① 季节条在场景页（全部 + 春夏秋冬，计数与夹具一致）；
+       ② 点「冬」只剩 season=winter 的卡、带【冬】徽标与 data-season；
+       ③ 与题材筛选是 AND；④ 清空筛选一并复位；⑤ 纯浏览不碰出图态。 */
+const sceneSeasonBar = () => panel.querySelector("#av3-scene-seasons");
+const sceneSeasonBtns = () => [...panel.querySelectorAll("#av3-scene-seasons button[data-season]")];
+const pageBase = () => SCENE_FIX.scenes.filter((s) => !s.manual && s.group !== "pose");
+const sceneSeasonN = (id) => pageBase().filter((s) => s.season === id).length;
+ck("场景页有季节筛选条（全部 + 春 / 夏 / 秋 / 冬）",
+  !!sceneSeasonBar() && sceneSeasonBtns().length === 5
+  && sceneSeasonBtns().map((b) => b.dataset.season).join("|") === "|spring|summer|autumn|winter",
+  sceneSeasonBtns().map((b) => b.textContent).join(" | "));
+ck("默认选中「全部」，计数 = 场景页总条数",
+  sceneSeasonBtns()[0]?.classList.contains("pri")
+  && sceneSeasonBtns()[0]?.textContent.includes(String(pageBase().length)),
+  `${sceneSeasonBtns()[0]?.textContent} vs ${pageBase().length}`);
+ck("四季按钮计数与夹具一致（各季都有 > 0）",
+  ["spring", "summer", "autumn", "winter"].every((id) => {
+    const b = sceneSeasonBtns().find((x) => x.dataset.season === id);
+    return b && sceneSeasonN(id) > 0 && b.textContent.includes(String(sceneSeasonN(id)));
+  }), sceneSeasonBtns().map((b) => b.textContent).join(" | "));
+const pickSceneSeason = async (sid) => {
+  sceneSeasonBtns().find((b) => b.dataset.season === sid)?.click();
+  await sleep(60);
+  await loadAllScenes();
+};
+await pickSceneSeason("winter");
+ck("点「冬」只剩 season=winter 的卡（条数 = 夹具冬季条数）",
+  sceneCards().length === sceneSeasonN("winter") && sceneCards().length > 0
+  && sceneCards().every((c) => c.dataset.season === "winter"),
+  `${sceneCards().length} vs ${sceneSeasonN("winter")}`);
+ck("冬季卡标题带【冬】季节徽标",
+  sceneCards().every((c) => /【冬】/.test(c.querySelector(".hd")?.textContent || "")),
+  sceneCards()[0]?.querySelector(".hd")?.textContent?.slice(0, 60));
+ck("选中冬季按钮高亮 pri",
+  sceneSeasonBtns().find((b) => b.dataset.season === "winter")?.classList.contains("pri"));
+/* 季节 × 题材 = AND（题材条跟着季节收窄后点第一条） */
+const wThemeBtn0 = panel.querySelector("#av3-scene-themes button[data-theme]");
+const wTheme = wThemeBtn0?.dataset.theme || "";
+const expWT = pageBase().filter((s) => s.season === "winter" && s.theme === wTheme).length;
+if (wThemeBtn0 && expWT > 0) {
+  wThemeBtn0.click();
+  await sleep(50);
+  await loadAllScenes();
+  ck(`季节 × 题材是 AND（冬 + ${wTheme}）`,
+    sceneCards().length === expWT
+    && sceneCards().every((c) => c.dataset.season === "winter"),
+    `${sceneCards().length} vs ${expWT}`);
+  [...panel.querySelectorAll("#av3-scene-themes button[data-theme]")]
+    .find((b) => b.dataset.theme === wTheme)?.click();
+  await sleep(50);
+  await loadAllScenes();
+  ck("取消题材后仍保持冬季筛选",
+    sceneCards().length === sceneSeasonN("winter"),
+    `${sceneCards().length} vs ${sceneSeasonN("winter")}`);
+} else {
+  ck("冬季至少有一个题材可测 AND", false, wTheme || "no theme");
+}
+/* 清空筛选：季节一并复位（回到 60 张首屏，与既有题材用例的起始态一致） */
+panel.querySelector("#av3-scene-clear")?.click();
+await sleep(60);
+ck("「清空筛选」把季节筛选一并复位（回「全部」、首屏回 60 张）",
+  sceneSeasonBtns()[0]?.classList.contains("pri") && sceneCards().length === 60,
+  `${sceneSeasonBtns()[0]?.className} / ${sceneCards().length} 张`);
+
 // ② 题材快捷筛选条
 const themeBar = () => panel.querySelector("#av3-scene-themes");
 ck("有题材快捷筛选条", !!themeBar());
@@ -3227,14 +3374,18 @@ ck("题材条默认按条数降序、最多 18 个 + 「更多」",
   `${[...themeBar().querySelectorAll("button[data-theme]")].length} 个`);
 const themeBtn = (t) => [...themeBar().querySelectorAll("button")]
   .find((b) => b.dataset.theme === t);
+/* v6.49.0：BDSM 题材条数改为从夹具现算（原来写死 19，L3/L4 各补 BDSM 后是 28）
+   —— 题材扩容不该再让冒烟靠手改魔法数字。 */
+const BDSM_N = (SCENE_FIX.scenes || []).filter((s) => s.theme === "BDSM"
+  && !s.manual_only && (s.group === "sfw" || s.group === "nsfw")).length;
 ck("题材条里有 BDSM", !!themeBtn("BDSM"),
   [...themeBar().querySelectorAll("button")].slice(0, 6)
     .map((b) => b.textContent).join("|"));
 themeBtn("BDSM").click();
 await sleep(30);
 ck("选题材后只剩该题材的卡",
-  sceneCards().length === 19 && sceneCards().every((c) => /【BDSM】/.test(c.textContent)),
-  `${sceneCards().length} 张`);
+  sceneCards().length === BDSM_N && sceneCards().every((c) => /【BDSM】/.test(c.textContent)),
+  `${sceneCards().length} / 期望 ${BDSM_N}`);
 ck("选中的题材按钮高亮",
   /pri/.test(themeBtn("BDSM")?.className || ""), themeBtn("BDSM")?.className);
 themeBtn("BDSM").click();
@@ -3281,9 +3432,9 @@ ck("收起后题材 chip 全部消失",
 ck("收起后仍显示当前题材（不会筛掉一半却看不出原因）",
   /当前：BDSM/.test(panel.querySelector("#av3-scene-themesum")?.textContent || ""),
   panel.querySelector("#av3-scene-themesum")?.textContent || "（没有摘要）");
-ck("收起后筛选仍然生效（卡片还是那 19 条 BDSM）",
-  sceneCards().length === 19 && sceneCards().every((c) => /【BDSM】/.test(c.textContent)),
-  `${sceneCards().length} 张`);
+ck(`收起后筛选仍然生效（卡片还是那 ${BDSM_N} 条 BDSM）`,
+  sceneCards().length === BDSM_N && sceneCards().every((c) => /【BDSM】/.test(c.textContent)),
+  `${sceneCards().length} / 期望 ${BDSM_N}`);
 ck("收起态箭头变 ▸",
   /▸/.test(themeTog()?.textContent || ""), themeTog()?.textContent);
 panel.querySelector("#av3-scene-themeclear").click();
@@ -4133,6 +4284,12 @@ ck("记住的姿势分类是「瑜伽」（v5.1.0 新状态）",
 ck("记住的题材条 / 部位条收起态都是布尔",
   typeof memo.sceneThemeOpen === "boolean" && typeof memo.nearPartOpen === "boolean",
   JSON.stringify({ t: memo.sceneThemeOpen, p: memo.nearPartOpen }));
+/* v6.44.0：服装库季节筛选也随界面记忆一起落盘（字符串："" / spring…winter） */
+ck("记住服装库季节筛选（_ui.outfitSeason 是字符串）",
+  typeof memo.outfitSeason === "string", JSON.stringify(memo.outfitSeason));
+/* v6.46.0：场景季节筛选同样随界面记忆落盘 */
+ck("记住场景季节筛选（_ui.sceneSeason 是字符串）",
+  typeof memo.sceneSeason === "string", JSON.stringify(memo.sceneSeason));
 ck("记住的展开态是数组（段的 openSecs）", Array.isArray(memo.openSecs),
   JSON.stringify(memo.openSecs));
 ck("记住的滚动是比例 0–1（left / right）",

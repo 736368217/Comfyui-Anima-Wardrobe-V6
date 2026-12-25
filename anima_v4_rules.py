@@ -42,8 +42,94 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 _POOLS_PATH = os.path.join(_HERE, "presets", "anima_v4_pools.json")
 _LEVELS_PATH = os.path.join(_HERE, "presets", "anima_v4_levels.json")
 _CHARS_PATH = os.path.join(_HERE, "presets", "anima_v4_characters.json")
+_CHAR_CAP_PATH = os.path.join(_HERE, "presets", "char_level_cap.json")
 
 _CACHE: dict = {}
+
+
+def char_level_caps() -> dict:
+    """角色级档位**上限**表 `{角色 tag: 0..4}`（v6.43.0）。
+
+    ⚠️ 为什么需要（而不是靠 char_feat）：char_feat 只会往正文里加标签、闭麦字段，
+       **管不了档位**。库里 L2/L3/L4 共 144 条场景，儿童体型的角色一旦入库，
+       随机搭配就可能把 nsfw 场景套到她身上 —— 数据层没有任何东西能挡。
+       这里给"这个角色最高能配到第几档"一个显式出口。
+
+    ⚠️ 文件可以缺席：缺席 = 一个上限都没有 = 与改动前**逐字节一致**（零漂移）。
+       改盘后走 `clear_cache()`（`POST /outfit-library/scene-override` 发同值），
+       或重启。
+    """
+    if "char_level_caps" in _CACHE:
+        return _CACHE["char_level_caps"]
+    caps = {}
+    try:
+        raw = (_load_json(_CHAR_CAP_PATH) or {}).get("caps") or {}
+        for k, v in raw.items():
+            try:
+                caps[str(k).strip().lower()] = max(0, min(4, int(v)))
+            except (TypeError, ValueError):
+                continue
+    except (OSError, ValueError):
+        caps = {}
+    _CACHE["char_level_caps"] = caps
+    return caps
+
+
+def char_level_cap(trigger: str):
+    """该角色的档位上限（int），没有上限返回 None。
+
+    三种命中方式：
+      ① 整串直接命中 —— 传进来的是 tag 本身（`haibara_ai`）；
+      ② trigger→tag 映射命中（`haibara ai, meitantei conan` → `haibara_ai`）；
+      ③ trigger 第一段裸名，空格↔下划线互转 —— 覆盖手填 / 库外角色。
+    """
+    caps = char_level_caps()
+    if not caps:
+        return None
+    t = str(trigger or "").strip().lower()
+    if not t:
+        return None
+    if t in caps:
+        return caps[t]
+    tag = _role_tag_of(t)
+    if tag:
+        v = caps.get(tag.strip().lower())
+        if v is not None:
+            return v
+    head = t.split(",")[0].strip()
+    for k, v in caps.items():
+        if head == k or head.replace(" ", "_") == k or head.replace("_", " ") == k:
+            return v
+    return None
+
+
+def clamp_level_for_roles(lv: int, triggers) -> tuple:
+    """把本轮档位夹到「受限角色里最严的那个上限」。返回 `(lv, 说明列表)`。
+
+    ⚠️ 必须在**任何抽取之前**调用（draw 里紧接 `LEVEL_NUM[lv_key]` 之后）：
+       夹完 lv 之后，用户显式套用的高档场景会自己让路 ——
+       `pinned_scene_id(..., level=lv)` 对 `canon_level > lv` 的场景返回空串，
+       引擎改按新档重抽。不这么做就是"套了 L3 场景 + 点了儿童角色还硬出"。
+    ⚠️ 无 caps 文件 / 都不受限时一次 rng 都不吃，返回原值。
+    """
+    caps = char_level_caps()
+    if not caps:
+        return lv, []
+    hit = None
+    for t in (triggers or []):
+        c = char_level_cap(t)
+        if c is not None and (hit is None or c < hit[0]):
+            hit = (c, t)
+    if hit is None:
+        return lv, []
+    cap, who = hit
+    if int(lv) <= cap:
+        return lv, []
+    return cap, [
+        "角色 `%s` 有档位上限 L%d → 本轮档位从 L%d 夹到 L%d，"
+        "连带套用的高档场景一起让路（按 L%d 重抽）"
+        % (_role_short(who), cap, int(lv), cap, cap)
+    ]
 
 
 def _load_json(path):
@@ -410,8 +496,30 @@ def _role_options() -> list:
 
 
 def role_pool(lv: int = 99) -> list:
-    """按档位过滤后的角色候选池。"""
-    return [o for o in _role_options() if o[2] <= lv]
+    """按档位过滤后的角色候选池。
+
+    v6.43.0：再叠一层**角色级上限** —— `lv` 超过该角色上限时她根本不进池，
+    于是"随机抽角色"这条路也不会把儿童角色配进高档场景。
+    ⚠️ `lv >= 99` 是"不限制档位"的哨兵（角色浏览器 / 旧的单人抽角色调用），
+       这条路上**不按上限过滤**，否则受限角色在面板列表里直接消失。
+    ⚠️ caps 为空时走原分支，一次判断都不多做（零漂移）。
+    """
+    caps = char_level_caps()
+    if not caps or int(lv) >= 99:
+        return [o for o in _role_options() if o[2] <= lv]
+    key = ("role_pool_capped", int(lv))
+    if key in _CACHE:
+        return _CACHE[key]
+    out = []
+    for o in _role_options():
+        if o[2] > lv:
+            continue
+        c = char_level_cap(o[1])
+        if c is not None and int(lv) > c:
+            continue
+        out.append(o)
+    _CACHE[key] = out
+    return out
 
 
 # 「人数构成」→ 该抽几位**女性**角色。
@@ -1061,6 +1169,13 @@ def char_output_tag_set() -> set:
 
     映射表里每条是 `texas, arknights` 这种「角色 + 作品」两段式，
     这里拆成 `{texas, arknights, ...}` 供自检 / 互斥 keep 使用。
+
+    v6.43.0：**LoRA 触发词一并纳入**。它们和角色 tag 是同一类东西（合法
+    danbooru 写法、天然超长），但以前只有角色 tag 进这张表 —— 一旦某套服装
+    预设把 `ye shunguang (enlightened state) (touch of dawnlight)
+    (zenless zone zero)`（74 字符）写进 tags，F11 就把整张图判死
+    （实测 check_v3_gate 的 sfw 档 1/200 偶发红，例证就是这个串）。
+    放行比删用户数据正确：那串本来就是 4 个形态叠加的正式写法。
     """
     if "char_output_tag_set" not in _CACHE:
         s = set()
@@ -1069,6 +1184,14 @@ def char_output_tag_set() -> set:
                 t = t.strip().lower()
                 if t:
                     s.add(t)
+        try:
+            for c in characters_data().get("characters") or []:
+                for t in (c.get("lora_trigger") or []):
+                    t = str(t or "").strip().lower()
+                    if t:
+                        s.add(t)
+        except Exception:
+            pass
         _CACHE["char_output_tag_set"] = s
     return _CACHE["char_output_tag_set"]
 
@@ -1330,6 +1453,66 @@ def scene_aspect(preset_id: str) -> str:
     if a:
         return a
     return (scene_aspects().get(pid) or {}).get("a") or "both"
+
+
+# ── v6.46.0：场景季节旁挂映射（用户 2026-12-20「场景搭配增加季节筛选」）────
+# 与 scene_aspects 同一套模式：数据在 presets/anima_v4_scene_seasons.json
+# （tools/build_scene_seasons.py 生成），不进 anima_v4_scenes.json —— 那是
+# build_scenes.py 的产物，重跑会被覆盖。文件缺席 / 坏了 → 空映射，所有场景
+# season 为空串 → 前端不渲染季节条（只影响浏览，绝不影响出图）。
+_SCENE_SEASON_PATH = os.path.join(_HERE, "presets", "anima_v4_scene_seasons.json")
+_SCENE_SEASON_IDS = ("spring", "summer", "autumn", "winter")
+_SCENE_SEASON_DEFAULT = [
+    {"id": "spring", "zh": "春", "desc": "樱花 / 花田 / 踏青"},
+    {"id": "summer", "zh": "夏", "desc": "海边 / 泳池 / 浴衣 / 花火祭典"},
+    {"id": "autumn", "zh": "秋", "desc": "红叶 / 银杏 / 落叶"},
+    {"id": "winter", "zh": "冬", "desc": "雪原 / 雪夜 / 初雪 / 极光"},
+]
+
+
+def scene_season_data() -> dict:
+    """`{"seasons": [...], "scenes": {id: {"s": season, "why": str}}}`。坏文件 → 空。"""
+    if "scene_seasons" not in _CACHE:
+        seasons = [dict(x) for x in _SCENE_SEASON_DEFAULT]
+        smap = {}
+        try:
+            with open(_SCENE_SEASON_PATH, "r", encoding="utf-8") as fh:
+                raw = json.load(fh) or {}
+            if isinstance(raw.get("seasons"), list) and raw.get("seasons"):
+                parsed = []
+                for sd in raw["seasons"]:
+                    if isinstance(sd, dict) and str(sd.get("id") or "").strip():
+                        sid = str(sd.get("id")).strip().lower()
+                        parsed.append({
+                            "id": sid,
+                            "zh": str(sd.get("zh") or sid).strip(),
+                            "desc": str(sd.get("desc") or ""),
+                        })
+                if parsed:
+                    seasons = parsed
+            for k, v in (raw.get("scenes") or {}).items():
+                s = str((v or {}).get("s") or "").strip().lower()
+                if s in _SCENE_SEASON_IDS:
+                    smap[str(k)] = {"s": s, "why": str((v or {}).get("why") or "")}
+        except Exception:
+            pass
+        _CACHE["scene_seasons"] = {"seasons": seasons, "scenes": smap}
+    return _CACHE["scene_seasons"]
+
+
+def scene_seasons_meta() -> list:
+    """面板季节条的按钮表（春/夏/秋/冬，带中文名 + 风格说明）。"""
+    return scene_season_data()["seasons"]
+
+
+def scene_seasons() -> dict:
+    """`{场景 id: {"s": "spring"…, "why": str}}`（原始旁挂映射，未标的不在表里）。"""
+    return scene_season_data()["scenes"]
+
+
+def scene_season(preset_id: str) -> str:
+    """单个场景的季节 id（spring/summer/autumn/winter）；未标 → 空串。"""
+    return (scene_seasons().get(str(preset_id or "")) or {}).get("s") or ""
 
 
 def scene_list() -> list:
@@ -5099,6 +5282,36 @@ def draw(level="suggestive", seed=None, *, base_prob=DEFAULT_BASE_PROB,
     locks = set(locks or ())
     forced = dict(forced or {})
     notes = []
+
+    # ── v6.43.0：角色级档位上限（儿童体型角色等）─────────────────────
+    # 必须在**一切抽取之前**。夹低之后：① 场景段按新档抽；② 用户显式套用的
+    # 高档场景由 `pinned_scene_id(..., level=lv)` 自己让路（level 不匹配返回
+    # 空串），③ `role_pool(lv)` 也按新档筛人。无 caps 时整段零 rng 消耗。
+    _cap_triggers = list(selected_roles or [])
+    if force_role:
+        _cap_triggers.append(force_role)
+    if _cap_triggers:
+        _cap_lv, _cap_notes = clamp_level_for_roles(lv, _cap_triggers)
+        if _cap_lv != lv:
+            lv = _cap_lv
+            lv_key = level_key_for_num(lv)
+            notes.extend(_cap_notes)
+            # 夹低之后，用户**显式套用**的高档场景必须让路 —— `pinned_scene_id`
+            # 只在 level 不匹配时返回空串，而 `forced["n_canon"]` / 面板「套用」
+            # 写进 `options.n_canon` 的那一条是**最高优先**，会绕过它的判定。
+            # 不在这里清，就是"点了儿童角色 + 硬套 L3 场景照样出图"。
+            _fsid = str(forced.get("n_canon") or "").strip()
+            if _fsid and int(canon_level(_fsid)) > lv:
+                forced.pop("n_canon", None)
+                notes.append("⚠️ 显式套用的场景 `%s` 是 L%d，超出本轮上限 → 已放弃该场景"
+                             % (_fsid, canon_level(_fsid)))
+            _bag = (weights.get("options") or {}).get("n_canon") or {}
+            _over = [k for k in _bag if int(canon_level(k)) > lv]
+            if _over:
+                weights.setdefault("options", {})["n_canon"] = {
+                    k: v for k, v in _bag.items() if k not in _over}
+                notes.append("⚠️ 权重里点满的 %d 条高档场景超出本轮上限 → 已剔除：%s"
+                             % (len(_over), "、".join(f"`{k}`" for k in _over[:3])))
 
     # ── v6.7.0：勾选池「每次运行自动随机」─────────────────────────────
     # 面板上勾了若干条（姿势库 / 艺术构图 / 特写搭配）并打开总开关后，
